@@ -8,20 +8,23 @@
 </head>
 <body>
 <h1>🏭 DSP Material Bus Calculator <a href="recipes.html" style="font-size:.85rem;color:#89b4fa;text-decoration:none;font-weight:400;margin-left:12px;">📜 Recipes</a></h1>
-<div class="layout">
-  <div class="sidebar">
-    <div class="actions">
-      <button onclick="selectAll()">Select All</button>
-      <button onclick="deselectAll()">Deselect All</button>
+  <div id="machine-speed-selectors"></div>
+  <div class="layout">
+    <div class="sidebar">
+      <div class="actions">
+        <button onclick="selectAll()">Select All</button>
+        <button onclick="deselectAll()">Deselect All</button>
+      </div>
+      <div id="building-list"></div>
     </div>
-    <div id="building-list"></div>
-  </div>
-  <div class="main">
-    <div class="summary" id="summary-bar">Select buildings to see material rates.</div>
+    <div class="main">
+      <div class="summary" id="summary-bar">Select buildings to see material rates.</div>
     <table>
       <thead><tr>
+        <th>#</th>
         <th onclick="sortBy('name')">Material</th>
         <th onclick="sortBy('type')">Type</th>
+        <th onclick="sortBy('tier')">Tier</th>
         <th onclick="sortBy('count')">Used In</th>
         <th onclick="sortBy('rate')">Rate (items/s)</th>
       </tr></thead>

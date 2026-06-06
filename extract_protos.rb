@@ -1,7 +1,12 @@
 #!/usr/bin/env ruby
 require 'json'
+require 'fileutils'
 
 BASE = "/home/douglas/tools/dsp/AssetRipper_export_20260605_221934/ExportedProject/Assets/Resources/prototypes"
+ICONS_SRC = "/home/douglas/tools/dsp/AssetRipper_export_20260605_221934/ExportedProject/Assets/Resources/icons/itemrecipe"
+TECH_ICONS_SRC = "/home/douglas/tools/dsp/AssetRipper_export_20260605_221934/ExportedProject/Assets/Resources/icons/tech"
+LOCALE_DIR = "/home/douglas/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/common/Dyson Sphere Program/Locale"
+OUT_DIR = '/home/douglas/tools/dsp/material_bus'
 
 ITEM_TYPES = {
   0 => "Unknown", 1 => "Resource", 2 => "Material", 3 => "Component",
@@ -17,108 +22,34 @@ RECIPE_MADE_IN = {
   15 => "MatrixLab"
 }
 
-# Matrix item names by color (lowest to highest tier)
 MATRIX_TIERS = [
-  { name: "ElectromagneticMatrix", color: "Blue" },
-  { name: "EnergyMatrix",          color: "Red" },
-  { name: "StructureMatrix",       color: "Yellow" },
-  { name: "InformationMatrix",     color: "Purple" },
-  { name: "GravityMatrix",         color: "Green" },
-  { name: "UniverseMatrix",        color: "White" },
+  { name: "Electromagnetic Matrix", color: "Blue" },
+  { name: "Energy Matrix",          color: "Red" },
+  { name: "Structure Matrix",       color: "Yellow" },
+  { name: "Information Matrix",     color: "Purple" },
+  { name: "Gravity Matrix",         color: "Green" },
+  { name: "Universe Matrix",        color: "White" },
 ].freeze
 
-ITEM_NAME_MAP = {
-  "water" => "Water", "iron-ore" => "IronOre", "copper-ore" => "CopperOre",
-  "silicium-ore" => "SiliconOre", "titanium-ore" => "TitaniumOre",
-  "stone-ore" => "StoneOre", "coal-ore" => "CoalOre", "oil" => "CrudeOil",
-  "gas-hydrate" => "FireIce", "diamond-ore" => "Kimberlite",
-  "fractal-silica" => "FractalSilicon", "grating-ore" => "OpticalGratingCrystal",
-  "bamboo-crystal" => "SpiniformStalagmiteCrystal",
-  "mono-mag-ore" => "MonopoleMagnet", "wood" => "Log", "plant-fuel" => "PlantFuel",
-  "soil-pile" => "SoilPile", "iron-plate" => "IronIngot", "magnet" => "Magnet",
-  "steel-plate" => "Steel", "copper-plate" => "CopperIngot",
-  "silicium-single-crystal" => "HighPuritySilicon", "titanium-plate" => "TitaniumIngot",
-  "titanium-alloy" => "TitaniumAlloy", "stone-brick" => "Stone",
-  "graphite" => "EnergeticGraphite", "glass" => "Glass", "prism" => "Prism",
-  "diamond" => "Diamond", "silicium-high-purity" => "CrystalSilicon",
-  "refined-oil" => "RefinedOil", "plastic" => "Plastic",
-  "sulphuric-acid" => "SulfuricAcid", "crystal-rubber" => "OrganicCrystal",
-  "titan-crystal" => "TitaniumCrystal", "titan-glass" => "TitaniumGlass",
-  "hydrogen" => "Hydrogen", "deuterium" => "Deuterium", "anti-matter" => "Antimatter",
-  "graphene" => "Graphene", "nanotube" => "CarbonNanotube",
-  "frame-material" => "FrameMaterial", "casimir-crystal" => "CasimirCrystal",
-  "strange-matter-generator" => "StrangeMatter", "explosive" => "CombustiveUnit",
-  "high-explosive" => "ExplosiveUnit", "particle-explosive" => "CrystalExplosive",
-  "terrain-tool" => "Foundation", "accelerator-1" => "AccelerantMK1",
-  "accelerator-2" => "AccelerantMK2", "accelerator-3" => "AccelerantMK3",
-  "gear-wheel" => "Gear", "magnetism-wire" => "Electromagnet",
-  "electric-motor" => "Motor", "mag-turbine" => "ElectromagneticTurbine",
-  "hyper-magnetism-ring" => "SuperMagneticRing",
-  "partical-capacitor" => "ParticleContainer",
-  "photon-capacitor-full" => "CriticalPhoton", "gravity-lens" => "GravitonLens",
-  "space-warper" => "SpaceWarper", "circuit-board" => "CircuitBoard",
-  "micro-component" => "MicrocrystallineComponent", "processor" => "Processor",
-  "plane-filter" => "PlaneFilter", "quantum-processor" => "QuantumChip",
-  "plasma-generator" => "PlasmaExciter", "particle-wide-band" => "ParticleBroadband",
-  "fusion-capacitor" => "AnnihilationConstraintSphere",
-  "photo-shifter" => "PhotonCombiner", "fuel-thruster" => "Thruster",
-  "ion-thruster" => "ReinforcedThruster", "engine" => "Engine",
-  "solar-collector" => "SolarSail", "dyson-sphere-component" => "DysonSphereComponent",
-  "rocket" => "Rocket", "bullet" => "Bullet", "bullet-titanium" => "TitaniumBullet",
-  "bullet-alloy" => "SuperAlloyBullet", "cannonball" => "CannonShell",
-  "cannonball-cluster" => "HighExplosiveShell", "cannonball-alloy" => "CrystalShell",
-  "capsule-energy" => "PlasmaCapsule", "capsule-antimatter" => "AntimatterCapsule",
-  "missile" => "Missile", "missile-supersonic" => "SupersonicMissile",
-  "missile-graviton" => "GravitonMissile", "em-disturb" => "EMDisturbCapsule",
-  "em-suppress" => "EMSuppressCapsule", "hydrogen-energy-fuel" => "HydrogenFuelRod",
-  "deuterium-energy-fuel" => "DeuteronFuelRod",
-  "antimatter-energy-fuel" => "AntimatterFuelRod",
-  "virtual-energy-fuel" => "VirtualFuelRod", "belt-1" => "ConveyorMK1",
-  "belt-2" => "ConveyorMK2", "belt-3" => "ConveyorMK3",
-  "inserter-1" => "InserterMK1", "inserter-2" => "InserterMK2",
-  "inserter-3" => "InserterMK3", "inserter-4" => "InserterMK4",
-  "splitter-4dir" => "Splitter", "monitor" => "TrafficMonitor",
-  "piler" => "Piler", "storage-1" => "StorageMK1", "storage-2" => "StorageMK2",
-  "logistic-station" => "PlanetaryLogisticsStation",
-  "interstellar-logistic-station" => "InterstellarLogisticsStation",
-  "orbital-collector" => "OrbitalCollector", "storage-tank" => "FluidStorageTank",
-  "delivery-machine" => "LogisticsDistributor", "tesla-coil" => "WirelessPowerTower",
-  "charging-pole" => "SatelliteSubstation", "wind-turbine" => "WindTurbine",
-  "fuel-plant" => "ThermalPowerPlant", "solar-panel" => "SolarPanel",
-  "accumulator" => "Accumulator", "accumulator-full" => "FullAccumulator",
-  "ray-receiver" => "RayReceiver", "energy-exchanger" => "EnergyExchanger",
-  "fusion-reactor" => "ArtificialStar",
-  "fusion-power-station" => "MiniFusionPowerStation",
-  "orbital-substation" => "SatelliteSubstation",
-  "geothermal-power-station" => "GeothermalPowerStation",
-  "mining-drill" => "MiningMachine", "smelter" => "ArcSmelter",
-  "assembler-1" => "AssemblingMachineMK1", "assembler-2" => "AssemblingMachineMK2",
-  "assembler-3" => "AssemblingMachineMK3", "water-pump" => "WaterPump",
-  "oil-extractor" => "OilExtractor", "oil-refinery" => "OilRefinery",
-  "chemical-plant" => "ChemicalPlant",
-  "hadron-collider" => "MiniatureParticleCollider",
-  "em-rail-ejector" => "EMRailEjector",
-  "vertical-launching-silo" => "VerticalLaunchingSilo", "spray-coater" => "SprayCoater",
-  "fractionator" => "Fractionator", "smelter-2" => "PlaneSmelter",
-  "mining-drill-mk2" => "AdvancedMiningMachine", "chemical-plant-2" => "ChemicalPlantMK2",
-  "assembler-4" => "AssemblingMachineMK4", "smelter-3" => "SmelterMK3",
-  "lighthouse" => "LaserTower", "lab" => "MatrixLab", "lab-2" => "MatrixLabMK2",
-  "turret-gauss" => "GaussTurret", "turret-laser" => "LaserTurret",
-  "turret-cannon" => "CannonTurret", "turret-plasma" => "PlasmaTurret",
-  "turret-missile" => "MissileTurret", "turret-disturb" => "DisturbTurret",
-  "turret-signal" => "SignalTower", "turret-shield" => "ShieldGenerator",
-  "battle-base" => "BattleBase", "turret-plasma-ground" => "GroundPlasmaTurret",
-  "logistic-drone" => "LogisticsDrone", "logistic-vessel" => "LogisticsVessel",
-  "delivery-drone" => "LogisticsCourier", "fighter-shield" => "GroundFighterE",
-  "fighter-plasma" => "GroundFighterA", "fighter-laser" => "GroundFighterF",
-  "warship-plasma" => "SpaceFighterA", "warship-laser" => "SpaceFighterF",
-  "memory" => "DFMemoryUnit", "silicon-neuron" => "DFSiliconNeuron",
-  "reassembler" => "DFReassembler", "negentropy" => "DFSingularity",
-  "virtual-particle" => "DFVirtualParticle", "energy-fragment" => "DFEnergyFragment",
-  "t-matrix" => "ElectromagneticMatrix", "e-matrix" => "EnergyMatrix",
-  "c-matrix" => "StructureMatrix", "i-matrix" => "InformationMatrix",
-  "g-matrix" => "GravityMatrix", "u-matrix" => "UniverseMatrix",
-}
+RECIPE_TYPE_SUFFIX = {
+  1 => " Smelting", 3 => " Refining", 8 => " Fractionating"
+}.freeze
+
+def load_locale(lang)
+  raw = File.binread("#{LOCALE_DIR}/#{lang}/prototype.txt")
+  text = raw.encode('UTF-8', 'UTF-16LE')
+  mapping = {}
+  text.each_line do |line|
+    line = line.strip
+    next if line.empty?
+    parts = line.split("\t")
+    next if parts.length < 4
+    cn = parts[0].strip
+    en = parts[-1].strip
+    mapping[cn] = en
+  end
+  mapping
+end
 
 def read_proto_file(path)
   text = File.read(path, encoding: 'UTF-8')
@@ -142,11 +73,13 @@ def decode_ints(hex)
   hex.scan(/.{8}/).map { |h| h.scan(/../).reverse.join.to_i(16) }
 end
 
-def icon_to_en(icon_path)
+def icon_name_to_en(icon_path)
   return nil if icon_path.nil? || icon_path.empty?
   name = icon_path.sub('Icons/ItemRecipe/', '')
-  ITEM_NAME_MAP[name] || name.split('-').map(&:capitalize).join
+  name.split('-').map(&:capitalize).join(' ')
 end
+
+locale_en = load_locale("1033")
 
 # Parse items
 items_raw = read_proto_file("#{BASE}/ItemProtoSet.asset")
@@ -154,15 +87,34 @@ items_by_id = {}
 items_raw.each do |r|
   id = r['ID'].to_i
   next if id == 0
-  en = icon_to_en(r['IconPath']) || "Item#{id}"
+  cn_name = r['Name'] || ''
+  icon_path = r['IconPath'] || ''
+  en = locale_en[cn_name] || icon_name_to_en(icon_path) || "Item#{id}"
+  icon_name = icon_path.sub('Icons/ItemRecipe/', '')
   items_by_id[id] = {
-    id: id, name: en, name_cn: r['Name'] || '',
+    id: id, name: en, name_cn: cn_name,
+    icon: icon_name.empty? ? nil : icon_name,
     type: ITEM_TYPES[r['Type'].to_i] || "Unknown",
     type_id: r['Type'].to_i, stack_size: (r['StackSize'] || "0").to_i,
     is_fluid: r['IsFluid'] == "1", grid_index: (r['GridIndex'] || "0").to_i
   }
 end
-items_by_id[1000] = { id: 1000, name: "Water", name_cn: "水", type: "Resource", type_id: 1, stack_size: 20, is_fluid: true, grid_index: 1107 }
+items_by_id[1000] = { id: 1000, name: "Water", name_cn: "水", icon: "water", type: "Resource", type_id: 1, stack_size: 20, is_fluid: true, grid_index: 1107 }
+
+item_names = items_by_id.values.map { |i| i[:name] }
+
+# Copy icons
+icons_dst = "#{OUT_DIR}/icons"
+FileUtils.mkdir_p(icons_dst)
+items_by_id.each do |id, item|
+  icon = item[:icon]
+  next if icon.nil? || icon.empty?
+  src = "#{ICONS_SRC}/#{icon}.png"
+  dst = "#{icons_dst}/#{icon}.png"
+  if File.exist?(src) && !File.exist?(dst)
+    FileUtils.cp(src, dst)
+  end
+end
 
 # Parse recipes
 recipes_raw = read_proto_file("#{BASE}/RecipeProtoSet.asset")
@@ -184,7 +136,7 @@ recipes_raw.each do |r|
   }
 end
 
-# Build matrix ID lookup (name → {id, color}) from the already-parsed items
+# Build matrix ID lookup (name → {id, color})
 matrix_by_id = {}
 MATRIX_TIERS.each do |m|
   found = items_by_id.values.find { |i| i[:name] == m[:name] }
@@ -201,7 +153,6 @@ techs_raw.each do |r|
   next if id == 0
   item_ids = decode_ints(r['Items'])
   item_counts = decode_ints(r['ItemPoints'])
-  # Determine color from highest-tier matrix among required items
   max_idx = -1
   color = nil
   item_ids.each do |iid|
@@ -214,8 +165,13 @@ techs_raw.each do |r|
       end
     end
   end
+  name_cn = (r['Name'] || '').sub(/^T/, '')
+  tech_en = locale_en[r['Name']] || name_cn
+  icon_path = r['IconPath'] || ''
+  icon_name = icon_path.sub('Icons/Tech/', '')
   techs << {
-    id: id, name_cn: r['Name'] || '',
+    id: id, name_cn: name_cn, name: tech_en,
+    icon: icon_name.empty? ? nil : icon_name,
     unlock_ids: decode_ints(r['UnlockRecipes']),
     pre_ids: decode_ints(r['PreTechs']),
     hash_needed: (r['HashNeeded'] || "0").to_i(16),
@@ -226,58 +182,38 @@ techs_raw.each do |r|
   }
 end
 
-# --- Build name mapping via dsp.json (match by ingredient/result IDs only) ---
-dsp = JSON.parse(File.read("/home/douglas/tools/dsp/dsp.json"))
-name_to_id = items_by_id.map { |id, it| [it[:name], id] }.to_h
-
+# Build recipe name mapping from locale
 id_to_name = {}
-
-# Build mapping: for each dsp.json recipe, find the game recipe that produces
-# the same set of result items from the same set of ingredient items
-# (ignore count differences since game was rebalanced)
-dsp["recipes"].each do |rname, rdata|
-  dsp_ing_ids = rdata["ingredients"].map { |i| name_to_id[i["item"]] }.compact.sort
-  dsp_res_ids = rdata["results"].map { |r| name_to_id[r["item"]] }.compact.sort
-  dsp_type = rdata["made_in"]
-
-  # Skip if item names not found (mining pseudo-recipes, outdated names)
-  next if dsp_ing_ids.empty? && dsp_res_ids.empty?
-  next if dsp_ing_ids.any?(&:nil?) || dsp_res_ids.any?(&:nil?)
-
-  match = recipes_by_id.values.find do |rec|
-    next false unless rec[:made_in] == dsp_type
-    next false unless rec[:ing_ids].sort == dsp_ing_ids
-    next false unless rec[:res_ids].sort == dsp_res_ids
-    true
-  end
-
-  if match
-    id_to_name[match[:id]] = rname
-  end
-end
-
-puts "Matched #{id_to_name.size} / #{dsp['recipes'].size} from dsp.json"
-
-# Generate names for remaining recipes
 recipes_list = recipes_by_id.values.sort_by { |r| r[:id] }
 recipes_list.each do |r|
-  next if id_to_name[r[:id]]
+  proto = recipes_raw.find { |rr| rr['ID'].to_i == r[:id] }
+  cn_name = proto ? proto['Name'] : nil
 
-  rnames = r[:res_ids].map { |rid| items_by_id[rid]&.dig(:name) || "Item#{rid}" }
-  base = rnames.join('And')
-  case r[:type_id]
-  when 1 then base += 'Smelting'
-  when 3 then base += 'Refining'
-  when 8 then base += 'Fractionating'
+  name = nil
+  if cn_name && locale_en[cn_name]
+    name = locale_en[cn_name]
   end
-  id_to_name[r[:id]] = base
+
+  if name && item_names.include?(name)
+    suffix = RECIPE_TYPE_SUFFIX[r[:type_id]]
+    name = "#{name}#{suffix}" if suffix
+  end
+
+  if name.nil?
+    rnames = r[:res_ids].map { |rid| items_by_id[rid]&.dig(:name) || "Item#{rid}" }
+    name = rnames.join('And')
+    suffix = RECIPE_TYPE_SUFFIX[r[:type_id]]
+    name = "#{name}#{suffix}" if suffix
+  end
+
+  id_to_name[r[:id]] = name
 end
 
 # Handle duplicate names (alternative recipes for same item)
 seen = Hash.new(0)
-id_to_name.each { |id, name| seen[name] += 1 }
-id_to_name.each do |id, name|
-  next if seen[name] == 1
+id_to_name.each { |id, n| seen[n] += 1 }
+id_to_name.each do |id, n|
+  next if seen[n] == 1
   r = recipes_by_id[id]
   ings = r[:ing_ids].map { |iid| items_by_id[iid]&.dig(:name) || "Item#{iid}" }.join('And')
   res = r[:res_ids].map { |rid| items_by_id[rid]&.dig(:name) || "Item#{rid}" }.join('And')
@@ -320,6 +256,17 @@ end
 tech_color = {}
 techs.each { |t| tech_color[t[:id]] = t[:color_name] }
 
+# Copy tech icons
+techs.each do |t|
+  icon = t[:icon]
+  next if icon.nil? || icon.empty?
+  src = "#{TECH_ICONS_SRC}/#{icon}.png"
+  dst = "#{icons_dst}/#{icon}.png"
+  if File.exist?(src) && !File.exist?(dst)
+    FileUtils.cp(src, dst)
+  end
+end
+
 # Build output
 items_out = items_by_id.values.sort_by { |i| i[:id] }
 recipes_out = recipes_list.map do |r|
@@ -347,14 +294,13 @@ techs_out = techs.sort_by { |t| t[:id] }.map do |t|
     item = items_by_id[it[:id]]
     { item: item&.dig(:name) || "Item#{it[:id]}", count: it[:count] }
   }
-  { id: t[:id], name_cn: t[:name_cn],
+  { id: t[:id], name: t[:name], name_cn: t[:name_cn], icon: t[:icon],
     unlock_ids: t[:unlock_ids], pre_ids: t[:pre_ids],
     hash_needed: t[:hash_needed],
     color_name: t[:color_name],
     items: items_req }
 end
 
-OUT_DIR = '/home/douglas/tools/dsp/material_bus'
 File.write("#{OUT_DIR}/dsp_latest_flat.json", JSON.pretty_generate({
   items: items_out, recipes: recipes_out, techs: techs_out
 }))

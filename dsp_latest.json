@@ -4,136 +4,150 @@
       "id": 1000,
       "name": "Water",
       "name_cn": "水",
+      "icon": "water",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 20,
       "is_fluid": true,
       "grid_index": 1107
     },
-    "IronOre": {
+    "Iron Ore": {
       "id": 1001,
-      "name": "IronOre",
+      "name": "Iron Ore",
       "name_cn": "铁矿",
+      "icon": "iron-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1101
     },
-    "CopperOre": {
+    "Copper Ore": {
       "id": 1002,
-      "name": "CopperOre",
+      "name": "Copper Ore",
       "name_cn": "铜矿",
+      "icon": "copper-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1102
     },
-    "SiliconOre": {
+    "Silicon Ore": {
       "id": 1003,
-      "name": "SiliconOre",
+      "name": "Silicon Ore",
       "name_cn": "硅石",
+      "icon": "silicium-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1105
     },
-    "TitaniumOre": {
+    "Titanium Ore": {
       "id": 1004,
-      "name": "TitaniumOre",
+      "name": "Titanium Ore",
       "name_cn": "钛石",
+      "icon": "titanium-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1106
     },
-    "StoneOre": {
+    "Stone": {
       "id": 1005,
-      "name": "StoneOre",
+      "name": "Stone",
       "name_cn": "石矿",
+      "icon": "stone-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1103
     },
-    "CoalOre": {
+    "Coal": {
       "id": 1006,
-      "name": "CoalOre",
+      "name": "Coal",
       "name_cn": "煤矿",
+      "icon": "coal-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1104
     },
-    "CrudeOil": {
+    "Oil": {
       "id": 1007,
-      "name": "CrudeOil",
+      "name": "Oil",
       "name_cn": "原油",
+      "icon": "oil",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 20,
       "is_fluid": true,
       "grid_index": 1108
     },
-    "FireIce": {
+    "Fire Ice": {
       "id": 1011,
-      "name": "FireIce",
+      "name": "Fire Ice",
       "name_cn": "可燃冰",
+      "icon": "gas-hydrate",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1614
     },
-    "Kimberlite": {
+    "Kimberlite Ore": {
       "id": 1012,
-      "name": "Kimberlite",
+      "name": "Kimberlite Ore",
       "name_cn": "金伯利矿石",
+      "icon": "diamond-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1114
     },
-    "FractalSilicon": {
+    "Fractal Silicon": {
       "id": 1013,
-      "name": "FractalSilicon",
+      "name": "Fractal Silicon",
       "name_cn": "分形硅石",
+      "icon": "fractal-silica",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1214
     },
-    "OpticalGratingCrystal": {
+    "Grating Crystal": {
       "id": 1014,
-      "name": "OpticalGratingCrystal",
+      "name": "Grating Crystal",
       "name_cn": "光栅石",
+      "icon": "grating-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1314
     },
-    "SpiniformStalagmiteCrystal": {
+    "Stalagmite Crystal": {
       "id": 1015,
-      "name": "SpiniformStalagmiteCrystal",
+      "name": "Stalagmite Crystal",
       "name_cn": "刺笋结晶",
+      "icon": "bamboo-crystal",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1414
     },
-    "MonopoleMagnet": {
+    "Unipolar Magnet": {
       "id": 1016,
-      "name": "MonopoleMagnet",
+      "name": "Unipolar Magnet",
       "name_cn": "单极磁石",
+      "icon": "mono-mag-ore",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 50,
@@ -144,36 +158,40 @@
       "id": 1030,
       "name": "Log",
       "name_cn": "木材",
+      "icon": "wood",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1714
     },
-    "PlantFuel": {
+    "Plant Fuel": {
       "id": 1031,
-      "name": "PlantFuel",
+      "name": "Plant Fuel",
       "name_cn": "植物燃料",
+      "icon": "plant-fuel",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 500,
       "is_fluid": false,
       "grid_index": 1814
     },
-    "SoilPile": {
+    "Soil Pile": {
       "id": 1099,
-      "name": "SoilPile",
+      "name": "Soil Pile",
       "name_cn": "沙土",
+      "icon": "soil-pile",
       "type": "Resource",
       "type_id": 1,
       "stack_size": 1000000,
       "is_fluid": false,
       "grid_index": 0
     },
-    "IronIngot": {
+    "Iron Ingot": {
       "id": 1101,
-      "name": "IronIngot",
+      "name": "Iron Ingot",
       "name_cn": "铁块",
+      "icon": "iron-plate",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
@@ -184,6 +202,7 @@
       "id": 1102,
       "name": "Magnet",
       "name_cn": "磁铁",
+      "icon": "magnet",
       "type": "Material",
       "type_id": 2,
       "stack_size": 200,
@@ -194,66 +213,73 @@
       "id": 1103,
       "name": "Steel",
       "name_cn": "钢材",
+      "icon": "steel-plate",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1401
     },
-    "CopperIngot": {
+    "Copper Ingot": {
       "id": 1104,
-      "name": "CopperIngot",
+      "name": "Copper Ingot",
       "name_cn": "铜块",
+      "icon": "copper-plate",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1202
     },
-    "HighPuritySilicon": {
+    "High-purity Silicon": {
       "id": 1105,
-      "name": "HighPuritySilicon",
+      "name": "High-purity Silicon",
       "name_cn": "高纯硅块",
+      "icon": "silicium-single-crystal",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1205
     },
-    "TitaniumIngot": {
+    "Titanium Ingot": {
       "id": 1106,
-      "name": "TitaniumIngot",
+      "name": "Titanium Ingot",
       "name_cn": "钛块",
+      "icon": "titanium-plate",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1206
     },
-    "TitaniumAlloy": {
+    "Titanium Alloy": {
       "id": 1107,
-      "name": "TitaniumAlloy",
+      "name": "Titanium Alloy",
       "name_cn": "钛合金",
+      "icon": "titanium-alloy",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1306
     },
-    "Stone": {
+    "Stone Brick": {
       "id": 1108,
-      "name": "Stone",
+      "name": "Stone Brick",
       "name_cn": "石材",
+      "icon": "stone-brick",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1203
     },
-    "EnergeticGraphite": {
+    "Energetic Graphite": {
       "id": 1109,
-      "name": "EnergeticGraphite",
+      "name": "Energetic Graphite",
       "name_cn": "高能石墨",
+      "icon": "graphite",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
@@ -264,6 +290,7 @@
       "id": 1110,
       "name": "Glass",
       "name_cn": "玻璃",
+      "icon": "glass",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
@@ -274,6 +301,7 @@
       "id": 1111,
       "name": "Prism",
       "name_cn": "棱镜",
+      "icon": "prism",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
@@ -284,26 +312,29 @@
       "id": 1112,
       "name": "Diamond",
       "name_cn": "金刚石",
+      "icon": "diamond",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1304
     },
-    "CrystalSilicon": {
+    "Crystal Silicon": {
       "id": 1113,
-      "name": "CrystalSilicon",
+      "name": "Crystal Silicon",
       "name_cn": "晶格硅",
+      "icon": "silicium-high-purity",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1305
     },
-    "RefinedOil": {
+    "Refined Oil": {
       "id": 1114,
-      "name": "RefinedOil",
+      "name": "Refined Oil",
       "name_cn": "精炼油",
+      "icon": "refined-oil",
       "type": "Material",
       "type_id": 2,
       "stack_size": 20,
@@ -314,46 +345,51 @@
       "id": 1115,
       "name": "Plastic",
       "name_cn": "塑料",
+      "icon": "plastic",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1308
     },
-    "SulfuricAcid": {
+    "Sulfuric Acid": {
       "id": 1116,
-      "name": "SulfuricAcid",
+      "name": "Sulfuric Acid",
       "name_cn": "硫酸",
+      "icon": "sulphuric-acid",
       "type": "Material",
       "type_id": 2,
       "stack_size": 20,
       "is_fluid": true,
       "grid_index": 1207
     },
-    "OrganicCrystal": {
+    "Organic Crystal": {
       "id": 1117,
-      "name": "OrganicCrystal",
+      "name": "Organic Crystal",
       "name_cn": "有机晶体",
+      "icon": "crystal-rubber",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1309
     },
-    "TitaniumCrystal": {
+    "Titanium Crystal": {
       "id": 1118,
-      "name": "TitaniumCrystal",
+      "name": "Titanium Crystal",
       "name_cn": "钛晶石",
+      "icon": "titan-crystal",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1409
     },
-    "TitaniumGlass": {
+    "Titanium Glass": {
       "id": 1119,
-      "name": "TitaniumGlass",
+      "name": "Titanium Glass",
       "name_cn": "钛化玻璃",
+      "icon": "titan-glass",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
@@ -364,6 +400,7 @@
       "id": 1120,
       "name": "Hydrogen",
       "name_cn": "氢",
+      "icon": "hydrogen",
       "type": "Material",
       "type_id": 2,
       "stack_size": 20,
@@ -374,6 +411,7 @@
       "id": 1121,
       "name": "Deuterium",
       "name_cn": "重氢",
+      "icon": "deuterium",
       "type": "Material",
       "type_id": 2,
       "stack_size": 20,
@@ -384,6 +422,7 @@
       "id": 1122,
       "name": "Antimatter",
       "name_cn": "反物质",
+      "icon": "anti-matter",
       "type": "Material",
       "type_id": 2,
       "stack_size": 20,
@@ -394,76 +433,84 @@
       "id": 1123,
       "name": "Graphene",
       "name_cn": "石墨烯",
+      "icon": "graphene",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1310
     },
-    "CarbonNanotube": {
+    "Carbon Nanotube": {
       "id": 1124,
-      "name": "CarbonNanotube",
+      "name": "Carbon Nanotube",
       "name_cn": "碳纳米管",
+      "icon": "nanotube",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1410
     },
-    "FrameMaterial": {
+    "Frame Material": {
       "id": 1125,
-      "name": "FrameMaterial",
+      "name": "Frame Material",
       "name_cn": "框架材料",
+      "icon": "frame-material",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1709
     },
-    "CasimirCrystal": {
+    "Casimir Crystal": {
       "id": 1126,
-      "name": "CasimirCrystal",
+      "name": "Casimir Crystal",
       "name_cn": "卡西米尔晶体",
+      "icon": "casimir-crystal",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1508
     },
-    "StrangeMatter": {
+    "Strange Matter": {
       "id": 1127,
-      "name": "StrangeMatter",
+      "name": "Strange Matter",
       "name_cn": "奇异物质",
+      "icon": "strange-matter-generator",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1408
     },
-    "CombustiveUnit": {
+    "Combustible Unit": {
       "id": 1128,
-      "name": "CombustiveUnit",
+      "name": "Combustible Unit",
       "name_cn": "燃烧单元",
+      "icon": "explosive",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1307
     },
-    "ExplosiveUnit": {
+    "Explosive Unit": {
       "id": 1129,
-      "name": "ExplosiveUnit",
+      "name": "Explosive Unit",
       "name_cn": "爆破单元",
+      "icon": "high-explosive",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1407
     },
-    "CrystalExplosive": {
+    "Crystal Explosive Unit": {
       "id": 1130,
-      "name": "CrystalExplosive",
+      "name": "Crystal Explosive Unit",
       "name_cn": "晶石爆破单元",
+      "icon": "particle-explosive",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
@@ -474,36 +521,40 @@
       "id": 1131,
       "name": "Foundation",
       "name_cn": "地基",
+      "icon": "terrain-tool",
       "type": "Decoration",
       "type_id": 7,
       "stack_size": 1000,
       "is_fluid": false,
       "grid_index": 1706
     },
-    "AccelerantMK1": {
+    "Proliferator Mk.I": {
       "id": 1141,
-      "name": "AccelerantMK1",
+      "name": "Proliferator Mk.I",
       "name_cn": "增产剂 Mk.I",
+      "icon": "accelerator-1",
       "type": "Material",
       "type_id": 2,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1406
     },
-    "AccelerantMK2": {
+    "Proliferator Mk.II": {
       "id": 1142,
-      "name": "AccelerantMK2",
+      "name": "Proliferator Mk.II",
       "name_cn": "增产剂 Mk.II",
+      "icon": "accelerator-2",
       "type": "Material",
       "type_id": 2,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1506
     },
-    "AccelerantMK3": {
+    "Proliferator Mk.III": {
       "id": 1143,
-      "name": "AccelerantMK3",
+      "name": "Proliferator Mk.III",
       "name_cn": "增产剂 Mk.III",
+      "icon": "accelerator-3",
       "type": "Material",
       "type_id": 2,
       "stack_size": 200,
@@ -514,106 +565,117 @@
       "id": 1201,
       "name": "Gear",
       "name_cn": "齿轮",
+      "icon": "gear-wheel",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1501
     },
-    "Electromagnet": {
+    "Magnetic Coil": {
       "id": 1202,
-      "name": "Electromagnet",
+      "name": "Magnetic Coil",
       "name_cn": "磁线圈",
+      "icon": "magnetism-wire",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1302
     },
-    "Motor": {
+    "Electric Motor": {
       "id": 1203,
-      "name": "Motor",
+      "name": "Electric Motor",
       "name_cn": "电动机",
+      "icon": "electric-motor",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1404
     },
-    "ElectromagneticTurbine": {
+    "Electromagnetic Turbine": {
       "id": 1204,
-      "name": "ElectromagneticTurbine",
+      "name": "Electromagnetic Turbine",
       "name_cn": "电磁涡轮",
+      "icon": "mag-turbine",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1504
     },
-    "SuperMagneticRing": {
+    "Super-magnetic Ring": {
       "id": 1205,
-      "name": "SuperMagneticRing",
+      "name": "Super-magnetic Ring",
       "name_cn": "超级磁场环",
+      "icon": "hyper-magnetism-ring",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1604
     },
-    "ParticleContainer": {
+    "Particle Container": {
       "id": 1206,
-      "name": "ParticleContainer",
+      "name": "Particle Container",
       "name_cn": "粒子容器",
+      "icon": "partical-capacitor",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1605
     },
-    "CriticalPhoton": {
+    "Critical Photon": {
       "id": 1208,
-      "name": "CriticalPhoton",
+      "name": "Critical Photon",
       "name_cn": "临界光子",
+      "icon": "photon-capacitor-full",
       "type": "Material",
       "type_id": 2,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1113
     },
-    "GravitonLens": {
+    "Graviton Lens": {
       "id": 1209,
-      "name": "GravitonLens",
+      "name": "Graviton Lens",
       "name_cn": "引力透镜",
+      "icon": "gravity-lens",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1705
     },
-    "SpaceWarper": {
+    "Space Warper": {
       "id": 1210,
-      "name": "SpaceWarper",
+      "name": "Space Warper",
       "name_cn": "空间翘曲器",
+      "icon": "space-warper",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1704
     },
-    "CircuitBoard": {
+    "Circuit Board": {
       "id": 1301,
-      "name": "CircuitBoard",
+      "name": "Circuit Board",
       "name_cn": "电路板",
+      "icon": "circuit-board",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1402
     },
-    "MicrocrystallineComponent": {
+    "Microcrystalline Component": {
       "id": 1302,
-      "name": "MicrocrystallineComponent",
+      "name": "Microcrystalline Component",
       "name_cn": "微晶元件",
+      "icon": "micro-component",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
@@ -624,66 +686,73 @@
       "id": 1303,
       "name": "Processor",
       "name_cn": "处理器",
+      "icon": "processor",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1505
     },
-    "PlaneFilter": {
+    "Plane Filter": {
       "id": 1304,
-      "name": "PlaneFilter",
+      "name": "Plane Filter",
       "name_cn": "位面过滤器",
+      "icon": "plane-filter",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1510
     },
-    "QuantumChip": {
+    "Quantum Chip": {
       "id": 1305,
-      "name": "QuantumChip",
+      "name": "Quantum Chip",
       "name_cn": "量子芯片",
+      "icon": "quantum-processor",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1511
     },
-    "PlasmaExciter": {
+    "Plasma Exciter": {
       "id": 1401,
-      "name": "PlasmaExciter",
+      "name": "Plasma Exciter",
       "name_cn": "电浆激发器",
+      "icon": "plasma-generator",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1502
     },
-    "ParticleBroadband": {
+    "Particle Broadband": {
       "id": 1402,
-      "name": "ParticleBroadband",
+      "name": "Particle Broadband",
       "name_cn": "粒子宽带",
+      "icon": "particle-wide-band",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1411
     },
-    "AnnihilationConstraintSphere": {
+    "Annihilation Constraint Sphere": {
       "id": 1403,
-      "name": "AnnihilationConstraintSphere",
+      "name": "Annihilation Constraint Sphere",
       "name_cn": "湮灭约束球",
+      "icon": "fusion-capacitor",
       "type": "Component",
       "type_id": 3,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 1311
     },
-    "PhotonCombiner": {
+    "Photon Combiner": {
       "id": 1404,
-      "name": "PhotonCombiner",
+      "name": "Photon Combiner",
       "name_cn": "光子合并器",
+      "icon": "photo-shifter",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
@@ -694,16 +763,18 @@
       "id": 1405,
       "name": "Thruster",
       "name_cn": "推进器2",
+      "icon": "fuel-thruster",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1602
     },
-    "ReinforcedThruster": {
+    "Reinforced Thruster": {
       "id": 1406,
-      "name": "ReinforcedThruster",
+      "name": "Reinforced Thruster",
       "name_cn": "加力推进器",
+      "icon": "ion-thruster",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
@@ -714,276 +785,304 @@
       "id": 1407,
       "name": "Engine",
       "name_cn": "动力引擎",
+      "icon": "engine",
       "type": "Component",
       "type_id": 3,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1601
     },
-    "SolarSail": {
+    "Solar Sail": {
       "id": 1501,
-      "name": "SolarSail",
+      "name": "Solar Sail",
       "name_cn": "太阳帆",
+      "icon": "solar-collector",
       "type": "Product",
       "type_id": 4,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1708
     },
-    "DysonSphereComponent": {
+    "Dyson Sphere Component": {
       "id": 1502,
-      "name": "DysonSphereComponent",
+      "name": "Dyson Sphere Component",
       "name_cn": "戴森球组件",
+      "icon": "dyson-sphere-component",
       "type": "Component",
       "type_id": 3,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1710
     },
-    "Rocket": {
+    "Small Carrier Rocket": {
       "id": 1503,
-      "name": "Rocket",
+      "name": "Small Carrier Rocket",
       "name_cn": "小型运载火箭",
+      "icon": "rocket",
       "type": "Product",
       "type_id": 4,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 1711
     },
-    "Bullet": {
+    "Magnum Ammo Box": {
       "id": 1601,
-      "name": "Bullet",
+      "name": "Magnum Ammo Box",
       "name_cn": "机枪弹箱",
+      "icon": "bullet",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1312
     },
-    "TitaniumBullet": {
+    "Titanium Ammo Box": {
       "id": 1602,
-      "name": "TitaniumBullet",
+      "name": "Titanium Ammo Box",
       "name_cn": "钛化弹箱",
+      "icon": "bullet-titanium",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1412
     },
-    "SuperAlloyBullet": {
+    "Superalloy Ammo Box": {
       "id": 1603,
-      "name": "SuperAlloyBullet",
+      "name": "Superalloy Ammo Box",
       "name_cn": "超合金弹箱",
+      "icon": "bullet-alloy",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1512
     },
-    "CannonShell": {
+    "Shell Set": {
       "id": 1604,
-      "name": "CannonShell",
+      "name": "Shell Set",
       "name_cn": "炮弹组",
+      "icon": "cannonball",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1513
     },
-    "HighExplosiveShell": {
+    "High-Explosive Shell Set": {
       "id": 1605,
-      "name": "HighExplosiveShell",
+      "name": "High-Explosive Shell Set",
       "name_cn": "高爆炮弹组",
+      "icon": "cannonball-cluster",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1613
     },
-    "CrystalShell": {
+    "Crystal Shell Set": {
       "id": 1606,
-      "name": "CrystalShell",
+      "name": "Crystal Shell Set",
       "name_cn": "晶石炮弹组",
+      "icon": "cannonball-alloy",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1713
     },
-    "PlasmaCapsule": {
+    "Plasma Capsule": {
       "id": 1607,
-      "name": "PlasmaCapsule",
+      "name": "Plasma Capsule",
       "name_cn": "等离子胶囊",
+      "icon": "capsule-energy",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1612
     },
-    "AntimatterCapsule": {
+    "Antimatter Capsule": {
       "id": 1608,
-      "name": "AntimatterCapsule",
+      "name": "Antimatter Capsule",
       "name_cn": "反物质胶囊",
+      "icon": "capsule-antimatter",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1712
     },
-    "Missile": {
+    "Missile Set": {
       "id": 1609,
-      "name": "Missile",
+      "name": "Missile Set",
       "name_cn": "导弹组",
+      "icon": "missile",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1213
     },
-    "SupersonicMissile": {
+    "Supersonic Missile Set": {
       "id": 1610,
-      "name": "SupersonicMissile",
+      "name": "Supersonic Missile Set",
       "name_cn": "超音速导弹组",
+      "icon": "missile-supersonic",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1313
     },
-    "GravitonMissile": {
+    "Gravity Missile Set": {
       "id": 1611,
-      "name": "GravitonMissile",
+      "name": "Gravity Missile Set",
       "name_cn": "引力导弹组",
+      "icon": "missile-graviton",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1413
     },
-    "EMDisturbCapsule": {
+    "Jamming Capsule": {
       "id": 1612,
-      "name": "EMDisturbCapsule",
+      "name": "Jamming Capsule",
       "name_cn": "电磁干扰胶囊",
+      "icon": "em-disturb",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1812
     },
-    "EMSuppressCapsule": {
+    "Suppressing Capsule": {
       "id": 1613,
-      "name": "EMSuppressCapsule",
+      "name": "Suppressing Capsule",
       "name_cn": "电磁压制胶囊",
+      "icon": "em-suppress",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1813
     },
-    "HydrogenFuelRod": {
+    "Hydrogen Fuel Rod": {
       "id": 1801,
-      "name": "HydrogenFuelRod",
+      "name": "Hydrogen Fuel Rod",
       "name_cn": "氢燃料棒",
+      "icon": "hydrogen-energy-fuel",
       "type": "Product",
       "type_id": 4,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 1209
     },
-    "DeuteronFuelRod": {
+    "Deuteron Fuel Rod": {
       "id": 1802,
-      "name": "DeuteronFuelRod",
+      "name": "Deuteron Fuel Rod",
       "name_cn": "氘核燃料棒",
+      "icon": "deuterium-energy-fuel",
       "type": "Product",
       "type_id": 4,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 1210
     },
-    "AntimatterFuelRod": {
+    "Antimatter Fuel Rod": {
       "id": 1803,
-      "name": "AntimatterFuelRod",
+      "name": "Antimatter Fuel Rod",
       "name_cn": "反物质燃料棒",
+      "icon": "antimatter-energy-fuel",
       "type": "Product",
       "type_id": 4,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 1211
     },
-    "VirtualFuelRod": {
+    "Strange Annihilation Fuel Rod": {
       "id": 1804,
-      "name": "VirtualFuelRod",
+      "name": "Strange Annihilation Fuel Rod",
       "name_cn": "金色燃料棒",
+      "icon": "virtual-energy-fuel",
       "type": "Product",
       "type_id": 4,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1212
     },
-    "ConveyorMK1": {
+    "Conveyor Belt Mk.I": {
       "id": 2001,
-      "name": "ConveyorMK1",
+      "name": "Conveyor Belt Mk.I",
       "name_cn": "低速传送带",
+      "icon": "belt-1",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 300,
       "is_fluid": false,
       "grid_index": 2201
     },
-    "ConveyorMK2": {
+    "Conveyor Belt Mk.II": {
       "id": 2002,
-      "name": "ConveyorMK2",
+      "name": "Conveyor Belt Mk.II",
       "name_cn": "高速传送带",
+      "icon": "belt-2",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 300,
       "is_fluid": false,
       "grid_index": 2202
     },
-    "ConveyorMK3": {
+    "Conveyor Belt Mk.III": {
       "id": 2003,
-      "name": "ConveyorMK3",
+      "name": "Conveyor Belt Mk.III",
       "name_cn": "极速传送带",
+      "icon": "belt-3",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 300,
       "is_fluid": false,
       "grid_index": 2203
     },
-    "InserterMK1": {
+    "Sorter Mk.I": {
       "id": 2011,
-      "name": "InserterMK1",
+      "name": "Sorter Mk.I",
       "name_cn": "低速分拣器",
+      "icon": "inserter-1",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 2301
     },
-    "InserterMK2": {
+    "Sorter Mk.II": {
       "id": 2012,
-      "name": "InserterMK2",
+      "name": "Sorter Mk.II",
       "name_cn": "高速分拣器",
+      "icon": "inserter-2",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 2302
     },
-    "InserterMK3": {
+    "Sorter Mk.III": {
       "id": 2013,
-      "name": "InserterMK3",
+      "name": "Sorter Mk.III",
       "name_cn": "极速分拣器",
+      "icon": "inserter-3",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 2303
     },
-    "InserterMK4": {
+    "Pile Sorter": {
       "id": 2014,
-      "name": "InserterMK4",
+      "name": "Pile Sorter",
       "name_cn": "集装分拣器",
+      "icon": "inserter-4",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
@@ -994,146 +1093,161 @@
       "id": 2020,
       "name": "Splitter",
       "name_cn": "四向分流器",
+      "icon": "splitter-4dir",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2204
     },
-    "TrafficMonitor": {
+    "Traffic Monitor": {
       "id": 2030,
-      "name": "TrafficMonitor",
+      "name": "Traffic Monitor",
       "name_cn": "流速器",
+      "icon": "monitor",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 2206
     },
-    "Piler": {
+    "Automatic Piler": {
       "id": 2040,
-      "name": "Piler",
+      "name": "Automatic Piler",
       "name_cn": "自动集装机",
+      "icon": "piler",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2205
     },
-    "StorageMK1": {
+    "Depot Mk.I": {
       "id": 2101,
-      "name": "StorageMK1",
+      "name": "Depot Mk.I",
       "name_cn": "小型储物仓",
+      "icon": "storage-1",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2208
     },
-    "StorageMK2": {
+    "Depot Mk.II": {
       "id": 2102,
-      "name": "StorageMK2",
+      "name": "Depot Mk.II",
       "name_cn": "大型储物仓",
+      "icon": "storage-2",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2209
     },
-    "PlanetaryLogisticsStation": {
+    "Planetary Logistics Station": {
       "id": 2103,
-      "name": "PlanetaryLogisticsStation",
+      "name": "Planetary Logistics Station",
       "name_cn": "物流运输站",
+      "icon": "logistic-station",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 10,
       "is_fluid": false,
       "grid_index": 2212
     },
-    "InterstellarLogisticsStation": {
+    "Interstellar Logistics Station": {
       "id": 2104,
-      "name": "InterstellarLogisticsStation",
+      "name": "Interstellar Logistics Station",
       "name_cn": "星际物流运输站",
+      "icon": "interstellar-logistic-station",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 10,
       "is_fluid": false,
       "grid_index": 2213
     },
-    "OrbitalCollector": {
+    "Orbital Collector": {
       "id": 2105,
-      "name": "OrbitalCollector",
+      "name": "Orbital Collector",
       "name_cn": "轨道采集器",
+      "icon": "orbital-collector",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 10,
       "is_fluid": false,
       "grid_index": 2214
     },
-    "FluidStorageTank": {
+    "Storage Tank": {
       "id": 2106,
-      "name": "FluidStorageTank",
+      "name": "Storage Tank",
       "name_cn": "储液罐",
+      "icon": "storage-tank",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2210
     },
-    "LogisticsDistributor": {
+    "Logistics Distributor": {
       "id": 2107,
-      "name": "LogisticsDistributor",
+      "name": "Logistics Distributor",
       "name_cn": "物流配送器",
+      "icon": "delivery-machine",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2211
     },
-    "WirelessPowerTower": {
+    "Tesla Tower": {
       "id": 2201,
-      "name": "WirelessPowerTower",
+      "name": "Tesla Tower",
       "name_cn": "电力感应塔",
+      "icon": "tesla-coil",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 2101
     },
-    "SatelliteSubstation": {
-      "id": 2212,
-      "name": "SatelliteSubstation",
-      "name_cn": "卫星配电站",
+    "Wireless Power Tower": {
+      "id": 2202,
+      "name": "Wireless Power Tower",
+      "name_cn": "无线输电塔",
+      "icon": "charging-pole",
       "type": "Logistics",
       "type_id": 5,
-      "stack_size": 30,
+      "stack_size": 100,
       "is_fluid": false,
-      "grid_index": 2103
+      "grid_index": 2102
     },
-    "WindTurbine": {
+    "Wind Turbine": {
       "id": 2203,
-      "name": "WindTurbine",
+      "name": "Wind Turbine",
       "name_cn": "风力涡轮机",
+      "icon": "wind-turbine",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2104
     },
-    "ThermalPowerPlant": {
+    "Thermal Power Plant": {
       "id": 2204,
-      "name": "ThermalPowerPlant",
+      "name": "Thermal Power Plant",
       "name_cn": "火力发电厂",
+      "icon": "fuel-plant",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2105
     },
-    "SolarPanel": {
+    "Solar Panel": {
       "id": 2205,
-      "name": "SolarPanel",
+      "name": "Solar Panel",
       "name_cn": "太阳能板",
+      "icon": "solar-panel",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
@@ -1144,196 +1258,227 @@
       "id": 2206,
       "name": "Accumulator",
       "name_cn": "蓄电器",
+      "icon": "accumulator",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2110
     },
-    "FullAccumulator": {
+    "Accumulator (full)": {
       "id": 2207,
-      "name": "FullAccumulator",
+      "name": "Accumulator (full)",
       "name_cn": "蓄电器（满）",
+      "icon": "accumulator-full",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2111
     },
-    "RayReceiver": {
+    "Ray Receiver": {
       "id": 2208,
-      "name": "RayReceiver",
+      "name": "Ray Receiver",
       "name_cn": "射线接收站",
+      "icon": "ray-receiver",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2112
     },
-    "EnergyExchanger": {
+    "Energy Exchanger": {
       "id": 2209,
-      "name": "EnergyExchanger",
+      "name": "Energy Exchanger",
       "name_cn": "能量枢纽",
+      "icon": "energy-exchanger",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2109
     },
-    "ArtificialStar": {
+    "Artificial Star": {
       "id": 2210,
-      "name": "ArtificialStar",
+      "name": "Artificial Star",
       "name_cn": "人造恒星",
+      "icon": "fusion-reactor",
       "type": "Production",
       "type_id": 6,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2113
     },
-    "MiniFusionPowerStation": {
+    "Mini Fusion Power Plant": {
       "id": 2211,
-      "name": "MiniFusionPowerStation",
+      "name": "Mini Fusion Power Plant",
       "name_cn": "微型聚变发电站",
+      "icon": "fusion-power-station",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2108
     },
-    "GeothermalPowerStation": {
+    "Satellite Substation": {
+      "id": 2212,
+      "name": "Satellite Substation",
+      "name_cn": "卫星配电站",
+      "icon": "orbital-substation",
+      "type": "Logistics",
+      "type_id": 5,
+      "stack_size": 30,
+      "is_fluid": false,
+      "grid_index": 2103
+    },
+    "Geothermal Power Station": {
       "id": 2213,
-      "name": "GeothermalPowerStation",
+      "name": "Geothermal Power Station",
       "name_cn": "地热发电站",
+      "icon": "geothermal-power-station",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2107
     },
-    "MiningMachine": {
+    "Mining Machine": {
       "id": 2301,
-      "name": "MiningMachine",
+      "name": "Mining Machine",
       "name_cn": "采矿机",
+      "icon": "mining-drill",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2305
     },
-    "ArcSmelter": {
+    "Arc Smelter": {
       "id": 2302,
-      "name": "ArcSmelter",
+      "name": "Arc Smelter",
       "name_cn": "电弧熔炉",
+      "icon": "smelter",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2401
     },
-    "AssemblingMachineMK1": {
+    "Assembling Machine Mk.I": {
       "id": 2303,
-      "name": "AssemblingMachineMK1",
+      "name": "Assembling Machine Mk.I",
       "name_cn": "制造台 Mk.I",
+      "icon": "assembler-1",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2404
     },
-    "AssemblingMachineMK2": {
+    "Assembling Machine Mk.II": {
       "id": 2304,
-      "name": "AssemblingMachineMK2",
+      "name": "Assembling Machine Mk.II",
       "name_cn": "制造台 Mk.II",
+      "icon": "assembler-2",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2405
     },
-    "AssemblingMachineMK3": {
+    "Assembling Machine Mk.III": {
       "id": 2305,
-      "name": "AssemblingMachineMK3",
+      "name": "Assembling Machine Mk.III",
       "name_cn": "制造台 Mk.III",
+      "icon": "assembler-3",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2406
     },
-    "WaterPump": {
+    "Water Pump": {
       "id": 2306,
-      "name": "WaterPump",
+      "name": "Water Pump",
       "name_cn": "抽水站",
+      "icon": "water-pump",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2307
     },
-    "OilExtractor": {
+    "Oil Extractor": {
       "id": 2307,
-      "name": "OilExtractor",
+      "name": "Oil Extractor",
       "name_cn": "原油萃取站",
+      "icon": "oil-extractor",
       "type": "Production",
       "type_id": 6,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2308
     },
-    "OilRefinery": {
+    "Oil Refinery": {
       "id": 2308,
-      "name": "OilRefinery",
+      "name": "Oil Refinery",
       "name_cn": "原油精炼厂",
+      "icon": "oil-refinery",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2309
     },
-    "ChemicalPlant": {
+    "Chemical Plant": {
       "id": 2309,
-      "name": "ChemicalPlant",
+      "name": "Chemical Plant",
       "name_cn": "化工厂",
+      "icon": "chemical-plant",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2311
     },
-    "MiniatureParticleCollider": {
+    "Miniature Particle Collider": {
       "id": 2310,
-      "name": "MiniatureParticleCollider",
+      "name": "Miniature Particle Collider",
       "name_cn": "微型粒子对撞机",
+      "icon": "hadron-collider",
       "type": "Production",
       "type_id": 6,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2313
     },
-    "EMRailEjector": {
+    "EM-Rail Ejector": {
       "id": 2311,
-      "name": "EMRailEjector",
+      "name": "EM-Rail Ejector",
       "name_cn": "电磁轨道弹射器",
+      "icon": "em-rail-ejector",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2411
     },
-    "VerticalLaunchingSilo": {
+    "Vertical Launching Silo": {
       "id": 2312,
-      "name": "VerticalLaunchingSilo",
+      "name": "Vertical Launching Silo",
       "name_cn": "垂直发射井",
+      "icon": "vertical-launching-silo",
       "type": "Production",
       "type_id": 6,
       "stack_size": 10,
       "is_fluid": false,
       "grid_index": 2412
     },
-    "SprayCoater": {
+    "Spray Coater": {
       "id": 2313,
-      "name": "SprayCoater",
+      "name": "Spray Coater",
       "name_cn": "喷涂机",
+      "icon": "spray-coater",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
@@ -1344,386 +1489,425 @@
       "id": 2314,
       "name": "Fractionator",
       "name_cn": "分馏塔",
+      "icon": "fractionator",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2310
     },
-    "PlaneSmelter": {
+    "Plane Smelter": {
       "id": 2315,
-      "name": "PlaneSmelter",
+      "name": "Plane Smelter",
       "name_cn": "位面熔炉",
+      "icon": "smelter-2",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2402
     },
-    "AdvancedMiningMachine": {
+    "Advanced Mining Machine": {
       "id": 2316,
-      "name": "AdvancedMiningMachine",
+      "name": "Advanced Mining Machine",
       "name_cn": "大型采矿机",
+      "icon": "mining-drill-mk2",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2306
     },
-    "ChemicalPlantMK2": {
+    "Quantum Chemical Plant": {
       "id": 2317,
-      "name": "ChemicalPlantMK2",
+      "name": "Quantum Chemical Plant",
       "name_cn": "化工厂 Mk.II",
+      "icon": "chemical-plant-2",
       "type": "Production",
       "type_id": 6,
       "stack_size": 30,
       "is_fluid": false,
       "grid_index": 2312
     },
-    "AssemblingMachineMK4": {
+    "Re-composing Assembler": {
       "id": 2318,
-      "name": "AssemblingMachineMK4",
+      "name": "Re-composing Assembler",
       "name_cn": "制造台 Mk.IV",
+      "icon": "assembler-4",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2407
     },
-    "SmelterMK3": {
+    "Negentropy Smelter": {
       "id": 2319,
-      "name": "SmelterMK3",
+      "name": "Negentropy Smelter",
       "name_cn": "熔炉 Mk.III",
+      "icon": "smelter-3",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2403
     },
-    "LaserTower": {
+    "Holo Beacon": {
       "id": 2401,
-      "name": "LaserTower",
+      "name": "Holo Beacon",
       "name_cn": "激光灯塔",
+      "icon": "lighthouse",
       "type": "Decoration",
       "type_id": 7,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2410
     },
-    "MatrixLab": {
+    "Matrix Lab": {
       "id": 2901,
-      "name": "MatrixLab",
+      "name": "Matrix Lab",
       "name_cn": "矩阵研究站",
+      "icon": "lab",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2408
     },
-    "MatrixLabMK2": {
+    "Self-evolution Lab": {
       "id": 2902,
-      "name": "MatrixLabMK2",
+      "name": "Self-evolution Lab",
       "name_cn": "矩阵研究站 Mk.II",
+      "icon": "lab-2",
       "type": "Production",
       "type_id": 6,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2409
     },
-    "GaussTurret": {
+    "Gauss Turret": {
       "id": 3001,
-      "name": "GaussTurret",
+      "name": "Gauss Turret",
       "name_cn": "高斯机枪塔",
+      "icon": "turret-gauss",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2501
     },
-    "LaserTurret": {
+    "Laser Turret": {
       "id": 3002,
-      "name": "LaserTurret",
+      "name": "Laser Turret",
       "name_cn": "高频激光塔",
+      "icon": "turret-laser",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2504
     },
-    "CannonTurret": {
+    "Implosion Cannon": {
       "id": 3003,
-      "name": "CannonTurret",
+      "name": "Implosion Cannon",
       "name_cn": "聚爆加农炮",
+      "icon": "turret-cannon",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2503
     },
-    "PlasmaTurret": {
+    "Plasma Turret": {
       "id": 3004,
-      "name": "PlasmaTurret",
+      "name": "Plasma Turret",
       "name_cn": "磁化电浆炮",
+      "icon": "turret-plasma",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2505
     },
-    "MissileTurret": {
+    "Missile Turret": {
       "id": 3005,
-      "name": "MissileTurret",
+      "name": "Missile Turret",
       "name_cn": "导弹防御塔",
+      "icon": "turret-missile",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2502
     },
-    "DisturbTurret": {
+    "Jammer Tower": {
       "id": 3006,
-      "name": "DisturbTurret",
+      "name": "Jammer Tower",
       "name_cn": "干扰塔",
+      "icon": "turret-disturb",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 2508
     },
-    "SignalTower": {
+    "Signal Tower": {
       "id": 3007,
-      "name": "SignalTower",
+      "name": "Signal Tower",
       "name_cn": "信标",
+      "icon": "turret-signal",
       "type": "Defense",
       "type_id": 9,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2509
     },
-    "ShieldGenerator": {
+    "Planetary Shield Generator": {
       "id": 3008,
-      "name": "ShieldGenerator",
+      "name": "Planetary Shield Generator",
       "name_cn": "护盾发生器",
+      "icon": "turret-shield",
       "type": "Defense",
       "type_id": 9,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2510
     },
-    "BattleBase": {
+    "Battlefield Analysis Base": {
       "id": 3009,
-      "name": "BattleBase",
+      "name": "Battlefield Analysis Base",
       "name_cn": "战场分析基站",
+      "icon": "battle-base",
       "type": "Defense",
       "type_id": 9,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2507
     },
-    "GroundPlasmaTurret": {
+    "SR Plasma Turret": {
       "id": 3010,
-      "name": "GroundPlasmaTurret",
+      "name": "SR Plasma Turret",
       "name_cn": "地面电浆炮",
+      "icon": "turret-plasma-ground",
       "type": "Turret",
       "type_id": 8,
       "stack_size": 20,
       "is_fluid": false,
       "grid_index": 2506
     },
-    "LogisticsDrone": {
+    "Logistics Drone": {
       "id": 5001,
-      "name": "LogisticsDrone",
+      "name": "Logistics Drone",
       "name_cn": "物流运输机",
+      "icon": "logistic-drone",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1702
     },
-    "LogisticsVessel": {
+    "Interstellar Logistics Vessel": {
       "id": 5002,
-      "name": "LogisticsVessel",
+      "name": "Interstellar Logistics Vessel",
       "name_cn": "星际物流运输船",
+      "icon": "logistic-vessel",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1703
     },
-    "LogisticsCourier": {
+    "Logistics Bot": {
       "id": 5003,
-      "name": "LogisticsCourier",
+      "name": "Logistics Bot",
       "name_cn": "配送运输机",
+      "icon": "delivery-drone",
       "type": "Logistics",
       "type_id": 5,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1701
     },
-    "GroundFighterE": {
+    "Prototype": {
       "id": 5101,
-      "name": "GroundFighterE",
+      "name": "Prototype",
       "name_cn": "地面战斗机-E型",
+      "icon": "fighter-shield",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1607
     },
-    "GroundFighterA": {
+    "Precision Drone": {
       "id": 5102,
-      "name": "GroundFighterA",
+      "name": "Precision Drone",
       "name_cn": "地面战斗机-A型",
+      "icon": "fighter-plasma",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1608
     },
-    "GroundFighterF": {
+    "Attack Drone": {
       "id": 5103,
-      "name": "GroundFighterF",
+      "name": "Attack Drone",
       "name_cn": "地面战斗机-F型",
+      "icon": "fighter-laser",
       "type": "Product",
       "type_id": 4,
       "stack_size": 100,
       "is_fluid": false,
       "grid_index": 1609
     },
-    "SpaceFighterA": {
+    "Corvette": {
       "id": 5111,
-      "name": "SpaceFighterA",
+      "name": "Corvette",
       "name_cn": "太空战斗机-A型",
+      "icon": "warship-plasma",
       "type": "Product",
       "type_id": 4,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1610
     },
-    "SpaceFighterF": {
+    "Destroyer": {
       "id": 5112,
-      "name": "SpaceFighterF",
+      "name": "Destroyer",
       "name_cn": "太空战斗机-F型",
+      "icon": "warship-laser",
       "type": "Product",
       "type_id": 4,
       "stack_size": 50,
       "is_fluid": false,
       "grid_index": 1611
     },
-    "DFMemoryUnit": {
+    "Dark Fog Matrix": {
       "id": 5201,
-      "name": "DFMemoryUnit",
+      "name": "Dark Fog Matrix",
       "name_cn": "存储单元",
+      "icon": "memory",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 1000,
       "is_fluid": false,
       "grid_index": 1807
     },
-    "DFSiliconNeuron": {
+    "Silicon-based Neuron": {
       "id": 5202,
-      "name": "DFSiliconNeuron",
+      "name": "Silicon-based Neuron",
       "name_cn": "硅基神经元",
+      "icon": "silicon-neuron",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 500,
       "is_fluid": false,
       "grid_index": 1809
     },
-    "DFReassembler": {
+    "Matter Recombinator": {
       "id": 5203,
-      "name": "DFReassembler",
+      "name": "Matter Recombinator",
       "name_cn": "物质重组器",
+      "icon": "reassembler",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 500,
       "is_fluid": false,
       "grid_index": 1811
     },
-    "DFSingularity": {
+    "Negentropy Singularity": {
       "id": 5204,
-      "name": "DFSingularity",
+      "name": "Negentropy Singularity",
       "name_cn": "负熵奇点",
+      "icon": "negentropy",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 500,
       "is_fluid": false,
       "grid_index": 1810
     },
-    "DFVirtualParticle": {
+    "Core Element": {
       "id": 5205,
-      "name": "DFVirtualParticle",
+      "name": "Core Element",
       "name_cn": "虚粒子",
+      "icon": "virtual-particle",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 500,
       "is_fluid": false,
       "grid_index": 1112
     },
-    "DFEnergyFragment": {
+    "Energy Shard": {
       "id": 5206,
-      "name": "DFEnergyFragment",
+      "name": "Energy Shard",
       "name_cn": "能量碎片",
+      "icon": "energy-fragment",
       "type": "DarkFog",
       "type_id": 10,
       "stack_size": 2000,
       "is_fluid": false,
       "grid_index": 1808
     },
-    "ElectromagneticMatrix": {
+    "Electromagnetic Matrix": {
       "id": 6001,
-      "name": "ElectromagneticMatrix",
+      "name": "Electromagnetic Matrix",
       "name_cn": "电磁矩阵",
+      "icon": "t-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1801
     },
-    "EnergyMatrix": {
+    "Energy Matrix": {
       "id": 6002,
-      "name": "EnergyMatrix",
+      "name": "Energy Matrix",
       "name_cn": "能量矩阵",
+      "icon": "e-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1802
     },
-    "StructureMatrix": {
+    "Structure Matrix": {
       "id": 6003,
-      "name": "StructureMatrix",
+      "name": "Structure Matrix",
       "name_cn": "结构矩阵",
+      "icon": "c-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1803
     },
-    "InformationMatrix": {
+    "Information Matrix": {
       "id": 6004,
-      "name": "InformationMatrix",
+      "name": "Information Matrix",
       "name_cn": "信息矩阵",
+      "icon": "i-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1804
     },
-    "GravityMatrix": {
+    "Gravity Matrix": {
       "id": 6005,
-      "name": "GravityMatrix",
+      "name": "Gravity Matrix",
       "name_cn": "引力矩阵",
+      "icon": "g-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
       "is_fluid": false,
       "grid_index": 1805
     },
-    "UniverseMatrix": {
+    "Universe Matrix": {
       "id": 6006,
-      "name": "UniverseMatrix",
+      "name": "Universe Matrix",
       "name_cn": "宇宙矩阵",
+      "icon": "u-matrix",
       "type": "Matrix",
       "type_id": 11,
       "stack_size": 200,
@@ -1732,20 +1916,20 @@
     }
   },
   "recipes": {
-    "IronSmelting": {
+    "Iron Ingot Smelting": {
       "id": 1,
-      "name": "IronSmelting",
+      "name": "Iron Ingot Smelting",
       "made_in": "Smelter",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronOre",
+          "item": "Iron Ore",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 1
         }
       ],
@@ -1753,14 +1937,14 @@
       "unlocked_by": null,
       "tier_color": "None"
     },
-    "MagnetSmelting": {
+    "Magnet Smelting": {
       "id": 2,
-      "name": "MagnetSmelting",
+      "name": "Magnet Smelting",
       "made_in": "Smelter",
       "time": 1.5,
       "ingredients": [
         {
-          "item": "IronOre",
+          "item": "Iron Ore",
           "count": 1
         }
       ],
@@ -1774,20 +1958,20 @@
       "unlocked_by": null,
       "tier_color": "None"
     },
-    "CopperSmelting": {
+    "Copper Ingot Smelting": {
       "id": 3,
-      "name": "CopperSmelting",
+      "name": "Copper Ingot Smelting",
       "made_in": "Smelter",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "CopperOre",
+          "item": "Copper Ore",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 1
         }
       ],
@@ -1795,20 +1979,20 @@
       "unlocked_by": null,
       "tier_color": "None"
     },
-    "StoneSmelting": {
+    "Stone Brick Smelting": {
       "id": 4,
-      "name": "StoneSmelting",
+      "name": "Stone Brick Smelting",
       "made_in": "Smelter",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "StoneOre",
+          "item": "Stone",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 1
         }
       ],
@@ -1823,7 +2007,7 @@
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 1
         }
       ],
@@ -1837,9 +2021,9 @@
       "unlocked_by": null,
       "tier_color": "None"
     },
-    "Electromagnet": {
+    "Magnetic Coil": {
       "id": 6,
-      "name": "Electromagnet",
+      "name": "Magnetic Coil",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
@@ -1848,13 +2032,13 @@
           "count": 2
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 2
         }
       ],
@@ -1862,14 +2046,14 @@
       "unlocked_by": null,
       "tier_color": "None"
     },
-    "WindTurbine": {
+    "Wind Turbine": {
       "id": 7,
-      "name": "WindTurbine",
+      "name": "Wind Turbine",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 6
         },
         {
@@ -1877,13 +2061,13 @@
           "count": 1
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "WindTurbine",
+          "item": "Wind Turbine",
           "count": 1
         }
       ],
@@ -1891,24 +2075,24 @@
       "unlocked_by": "Tech1001",
       "tier_color": "None"
     },
-    "WirelessPowerTower": {
+    "Tesla Tower": {
       "id": 8,
-      "name": "WirelessPowerTower",
+      "name": "Tesla Tower",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "WirelessPowerTower",
+          "item": "Tesla Tower",
           "count": 1
         }
       ],
@@ -1916,24 +2100,24 @@
       "unlocked_by": "Tech1001",
       "tier_color": "None"
     },
-    "ElectromagneticMatrix": {
+    "Electromagnetic Matrix": {
       "id": 9,
-      "name": "ElectromagneticMatrix",
+      "name": "Electromagnetic Matrix",
       "made_in": "MatrixLab",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "ElectromagneticMatrix",
+          "item": "Electromagnetic Matrix",
           "count": 1
         }
       ],
@@ -1941,14 +2125,14 @@
       "unlocked_by": "Tech1002",
       "tier_color": "None"
     },
-    "MatrixLab": {
+    "Matrix Lab": {
       "id": 10,
-      "name": "MatrixLab",
+      "name": "Matrix Lab",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 8
         },
         {
@@ -1956,17 +2140,17 @@
           "count": 4
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 4
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "MatrixLab",
+          "item": "Matrix Lab",
           "count": 1
         }
       ],
@@ -1995,14 +2179,14 @@
       "unlocked_by": "Tech1101",
       "tier_color": "Blue"
     },
-    "PlasmaExciter": {
+    "Plasma Exciter": {
       "id": 12,
-      "name": "PlasmaExciter",
+      "name": "Plasma Exciter",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 4
         },
         {
@@ -2012,7 +2196,7 @@
       ],
       "results": [
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 1
         }
       ],
@@ -2020,24 +2204,24 @@
       "unlocked_by": "Tech1101",
       "tier_color": "Blue"
     },
-    "SatelliteSubstationFromWirelessPowerTowerAndPlasmaExciter": {
+    "Wireless Power Tower": {
       "id": 13,
-      "name": "SatelliteSubstationFromWirelessPowerTowerAndPlasmaExciter",
+      "name": "Wireless Power Tower",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "WirelessPowerTower",
+          "item": "Tesla Tower",
           "count": 1
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "SatelliteSubstation",
+          "item": "Wireless Power Tower",
           "count": 1
         }
       ],
@@ -2045,9 +2229,9 @@
       "unlocked_by": "Tech1101",
       "tier_color": "Blue"
     },
-    "OilExtractor": {
+    "Oil Extractor": {
       "id": 14,
-      "name": "OilExtractor",
+      "name": "Oil Extractor",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
@@ -2056,21 +2240,21 @@
           "count": 12
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 12
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 6
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "OilExtractor",
+          "item": "Oil Extractor",
           "count": 1
         }
       ],
@@ -2078,9 +2262,9 @@
       "unlocked_by": "Tech1102",
       "tier_color": "Blue"
     },
-    "OilRefinery": {
+    "Oil Refinery": {
       "id": 15,
-      "name": "OilRefinery",
+      "name": "Oil Refinery",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -2089,21 +2273,21 @@
           "count": 10
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 10
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 6
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 6
         }
       ],
       "results": [
         {
-          "item": "OilRefinery",
+          "item": "Oil Refinery",
           "count": 1
         }
       ],
@@ -2111,14 +2295,14 @@
       "unlocked_by": "Tech1102",
       "tier_color": "Blue"
     },
-    "PlasmaRefining": {
+    "Plasma Refining": {
       "id": 16,
-      "name": "PlasmaRefining",
+      "name": "Plasma Refining",
       "made_in": "OilRefinery",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "CrudeOil",
+          "item": "Oil",
           "count": 2
         }
       ],
@@ -2128,7 +2312,7 @@
           "count": 1
         },
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 2
         }
       ],
@@ -2136,20 +2320,20 @@
       "unlocked_by": "Tech1102",
       "tier_color": "Blue"
     },
-    "GraphiteSmelting": {
+    "Energetic Graphite Smelting": {
       "id": 17,
-      "name": "GraphiteSmelting",
+      "name": "Energetic Graphite Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "CoalOre",
+          "item": "Coal",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 1
         }
       ],
@@ -2157,14 +2341,14 @@
       "unlocked_by": "Tech1402",
       "tier_color": "Blue"
     },
-    "EnergyMatrix": {
+    "Energy Matrix": {
       "id": 18,
-      "name": "EnergyMatrix",
+      "name": "Energy Matrix",
       "made_in": "MatrixLab",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 2
         },
         {
@@ -2174,7 +2358,7 @@
       ],
       "results": [
         {
-          "item": "EnergyMatrix",
+          "item": "Energy Matrix",
           "count": 1
         }
       ],
@@ -2182,14 +2366,14 @@
       "unlocked_by": "Tech1111",
       "tier_color": "Blue"
     },
-    "HydrogenFuelRod": {
+    "Hydrogen Fuel Rod": {
       "id": 19,
-      "name": "HydrogenFuelRod",
+      "name": "Hydrogen Fuel Rod",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 1
         },
         {
@@ -2199,7 +2383,7 @@
       ],
       "results": [
         {
-          "item": "HydrogenFuelRod",
+          "item": "Hydrogen Fuel Rod",
           "count": 2
         }
       ],
@@ -2218,7 +2402,7 @@
           "count": 2
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 3
         }
       ],
@@ -2232,24 +2416,24 @@
       "unlocked_by": "Tech1113",
       "tier_color": "Red"
     },
-    "ReinforcedThruster": {
+    "Reinforced Thruster": {
       "id": 21,
-      "name": "ReinforcedThruster",
+      "name": "Reinforced Thruster",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 5
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 5
         }
       ],
       "results": [
         {
-          "item": "ReinforcedThruster",
+          "item": "Reinforced Thruster",
           "count": 1
         }
       ],
@@ -2257,9 +2441,9 @@
       "unlocked_by": "Tech1114",
       "tier_color": "Red"
     },
-    "ChemicalPlant": {
+    "Chemical Plant": {
       "id": 22,
-      "name": "ChemicalPlant",
+      "name": "Chemical Plant",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
@@ -2268,7 +2452,7 @@
           "count": 8
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 8
         },
         {
@@ -2276,13 +2460,13 @@
           "count": 8
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "ChemicalPlant",
+          "item": "Chemical Plant",
           "count": 1
         }
       ],
@@ -2297,11 +2481,11 @@
       "time": 3.0,
       "ingredients": [
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 2
         },
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 1
         }
       ],
@@ -2315,18 +2499,18 @@
       "unlocked_by": "Tech1121",
       "tier_color": "Blue"
     },
-    "SulfuricAcidFromStone": {
+    "Sulfuric Acid": {
       "id": 24,
-      "name": "SulfuricAcidFromStone",
+      "name": "Sulfuric Acid",
       "made_in": "ChemicalPlant",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 6
         },
         {
-          "item": "StoneOre",
+          "item": "Stone",
           "count": 8
         },
         {
@@ -2336,7 +2520,7 @@
       ],
       "results": [
         {
-          "item": "SulfuricAcid",
+          "item": "Sulfuric Acid",
           "count": 4
         }
       ],
@@ -2344,9 +2528,9 @@
       "unlocked_by": "Tech1121",
       "tier_color": "Blue"
     },
-    "OrganicCrystalFromPlastic": {
+    "Organic Crystal": {
       "id": 25,
-      "name": "OrganicCrystalFromPlastic",
+      "name": "Organic Crystal",
       "made_in": "ChemicalPlant",
       "time": 6.0,
       "ingredients": [
@@ -2355,7 +2539,7 @@
           "count": 2
         },
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 1
         },
         {
@@ -2365,7 +2549,7 @@
       ],
       "results": [
         {
-          "item": "OrganicCrystal",
+          "item": "Organic Crystal",
           "count": 1
         }
       ],
@@ -2373,24 +2557,24 @@
       "unlocked_by": "Tech1122",
       "tier_color": "Red"
     },
-    "TitaniumCrystal": {
+    "Titanium Crystal": {
       "id": 26,
-      "name": "TitaniumCrystal",
+      "name": "Titanium Crystal",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "OrganicCrystal",
+          "item": "Organic Crystal",
           "count": 1
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "TitaniumCrystal",
+          "item": "Titanium Crystal",
           "count": 1
         }
       ],
@@ -2398,9 +2582,9 @@
       "unlocked_by": "Tech1123",
       "tier_color": "Red"
     },
-    "StructureMatrix": {
+    "Structure Matrix": {
       "id": 27,
-      "name": "StructureMatrix",
+      "name": "Structure Matrix",
       "made_in": "MatrixLab",
       "time": 8.0,
       "ingredients": [
@@ -2409,13 +2593,13 @@
           "count": 1
         },
         {
-          "item": "TitaniumCrystal",
+          "item": "Titanium Crystal",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "StructureMatrix",
+          "item": "Structure Matrix",
           "count": 1
         }
       ],
@@ -2423,14 +2607,14 @@
       "unlocked_by": "Tech1124",
       "tier_color": "Red"
     },
-    "CasimirCrystalFromTitanium": {
+    "Casimir Crystal": {
       "id": 28,
-      "name": "CasimirCrystalFromTitanium",
+      "name": "Casimir Crystal",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "TitaniumCrystal",
+          "item": "Titanium Crystal",
           "count": 1
         },
         {
@@ -2444,7 +2628,7 @@
       ],
       "results": [
         {
-          "item": "CasimirCrystal",
+          "item": "Casimir Crystal",
           "count": 1
         }
       ],
@@ -2452,14 +2636,14 @@
       "unlocked_by": "Tech1125",
       "tier_color": "Yellow"
     },
-    "CasimirCrystalFromOpticalGratingCrystal": {
+    "Casimir Crystal (advanced)": {
       "id": 29,
-      "name": "CasimirCrystalFromOpticalGratingCrystal",
+      "name": "Casimir Crystal (advanced)",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "OpticalGratingCrystal",
+          "item": "Grating Crystal",
           "count": 8
         },
         {
@@ -2473,7 +2657,7 @@
       ],
       "results": [
         {
-          "item": "CasimirCrystal",
+          "item": "Casimir Crystal",
           "count": 1
         }
       ],
@@ -2481,9 +2665,9 @@
       "unlocked_by": "Tech1125",
       "tier_color": "Yellow"
     },
-    "TitaniumGlass": {
+    "Titanium Glass": {
       "id": 30,
-      "name": "TitaniumGlass",
+      "name": "Titanium Glass",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
@@ -2492,7 +2676,7 @@
           "count": 2
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 2
         },
         {
@@ -2502,7 +2686,7 @@
       ],
       "results": [
         {
-          "item": "TitaniumGlass",
+          "item": "Titanium Glass",
           "count": 2
         }
       ],
@@ -2510,18 +2694,18 @@
       "unlocked_by": "Tech1126",
       "tier_color": "Yellow"
     },
-    "GrapheneFromGraphiteAndSulfuric": {
+    "Graphene": {
       "id": 31,
-      "name": "GrapheneFromGraphiteAndSulfuric",
+      "name": "Graphene",
       "made_in": "ChemicalPlant",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 3
         },
         {
-          "item": "SulfuricAcid",
+          "item": "Sulfuric Acid",
           "count": 1
         }
       ],
@@ -2535,14 +2719,14 @@
       "unlocked_by": "Tech1131",
       "tier_color": "Blue"
     },
-    "GrapheneFromFireIce": {
+    "Graphene (advanced)": {
       "id": 32,
-      "name": "GrapheneFromFireIce",
+      "name": "Graphene (advanced)",
       "made_in": "ChemicalPlant",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "FireIce",
+          "item": "Fire Ice",
           "count": 2
         }
       ],
@@ -2560,9 +2744,9 @@
       "unlocked_by": "Tech1131",
       "tier_color": "Blue"
     },
-    "CarbonNanotubeFromGraphene": {
+    "Carbon Nanotube": {
       "id": 33,
-      "name": "CarbonNanotubeFromGraphene",
+      "name": "Carbon Nanotube",
       "made_in": "ChemicalPlant",
       "time": 4.0,
       "ingredients": [
@@ -2571,13 +2755,13 @@
           "count": 3
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 2
         }
       ],
@@ -2585,20 +2769,20 @@
       "unlocked_by": "Tech1132",
       "tier_color": "Yellow"
     },
-    "SiliconOreFromStone": {
+    "Silicon Ore Smelting": {
       "id": 34,
-      "name": "SiliconOreFromStone",
+      "name": "Silicon Ore Smelting",
       "made_in": "Smelter",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "StoneOre",
+          "item": "Stone",
           "count": 10
         }
       ],
       "results": [
         {
-          "item": "SiliconOre",
+          "item": "Silicon Ore",
           "count": 1
         }
       ],
@@ -2606,20 +2790,20 @@
       "unlocked_by": "Tech1402",
       "tier_color": "Blue"
     },
-    "CarbonNanotubeFromSpiniform": {
+    "Carbon Nanotube (advanced)": {
       "id": 35,
-      "name": "CarbonNanotubeFromSpiniform",
+      "name": "Carbon Nanotube (advanced)",
       "made_in": "ChemicalPlant",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "SpiniformStalagmiteCrystal",
+          "item": "Stalagmite Crystal",
           "count": 6
         }
       ],
       "results": [
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 2
         }
       ],
@@ -2627,18 +2811,18 @@
       "unlocked_by": "Tech1132",
       "tier_color": "Yellow"
     },
-    "ParticleBroadband": {
+    "Particle Broadband": {
       "id": 36,
-      "name": "ParticleBroadband",
+      "name": "Particle Broadband",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 2
         },
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 2
         },
         {
@@ -2648,7 +2832,7 @@
       ],
       "results": [
         {
-          "item": "ParticleBroadband",
+          "item": "Particle Broadband",
           "count": 1
         }
       ],
@@ -2656,20 +2840,20 @@
       "unlocked_by": "Tech1133",
       "tier_color": "Yellow"
     },
-    "CrystalSiliconFromIngot": {
+    "Crystal Silicon Smelting": {
       "id": 37,
-      "name": "CrystalSiliconFromIngot",
+      "name": "Crystal Silicon Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 1
         }
       ],
@@ -2677,24 +2861,24 @@
       "unlocked_by": "Tech1403",
       "tier_color": "Red"
     },
-    "PlaneFilter": {
+    "Plane Filter": {
       "id": 38,
-      "name": "PlaneFilter",
+      "name": "Plane Filter",
       "made_in": "AssemblingMachine",
       "time": 12.0,
       "ingredients": [
         {
-          "item": "CasimirCrystal",
+          "item": "Casimir Crystal",
           "count": 1
         },
         {
-          "item": "TitaniumGlass",
+          "item": "Titanium Glass",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "PlaneFilter",
+          "item": "Plane Filter",
           "count": 1
         }
       ],
@@ -2702,22 +2886,22 @@
       "unlocked_by": "Tech1141",
       "tier_color": "Purple"
     },
-    "MiniatureParticleCollider": {
+    "Miniature Particle Collider": {
       "id": 39,
-      "name": "MiniatureParticleCollider",
+      "name": "Miniature Particle Collider",
       "made_in": "AssemblingMachine",
       "time": 15.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 20
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 20
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 25
         },
         {
@@ -2731,7 +2915,7 @@
       ],
       "results": [
         {
-          "item": "MiniatureParticleCollider",
+          "item": "Miniature Particle Collider",
           "count": 1
         }
       ],
@@ -2739,9 +2923,9 @@
       "unlocked_by": "Tech1142",
       "tier_color": "Yellow"
     },
-    "DeuteriumInParticleCollider": {
+    "Deuterium": {
       "id": 40,
-      "name": "DeuteriumInParticleCollider",
+      "name": "Deuterium",
       "made_in": "MiniatureParticleCollider",
       "time": 2.5,
       "ingredients": [
@@ -2760,14 +2944,14 @@
       "unlocked_by": "Tech1142",
       "tier_color": "Yellow"
     },
-    "DeuteronFuelRod": {
+    "Deuteron Fuel Rod": {
       "id": 41,
-      "name": "DeuteronFuelRod",
+      "name": "Deuteron Fuel Rod",
       "made_in": "AssemblingMachine",
       "time": 12.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 1
         },
         {
@@ -2775,13 +2959,13 @@
           "count": 20
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "DeuteronFuelRod",
+          "item": "Deuteron Fuel Rod",
           "count": 2
         }
       ],
@@ -2789,14 +2973,14 @@
       "unlocked_by": "Tech1416",
       "tier_color": "Yellow"
     },
-    "AnnihilationConstraintSphere": {
+    "Annihilation Constraint Sphere": {
       "id": 42,
-      "name": "AnnihilationConstraintSphere",
+      "name": "Annihilation Constraint Sphere",
       "made_in": "AssemblingMachine",
       "time": 20.0,
       "ingredients": [
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 1
         },
         {
@@ -2806,7 +2990,7 @@
       ],
       "results": [
         {
-          "item": "AnnihilationConstraintSphere",
+          "item": "Annihilation Constraint Sphere",
           "count": 1
         }
       ],
@@ -2814,32 +2998,32 @@
       "unlocked_by": "Tech1145",
       "tier_color": "Green"
     },
-    "ArtificialStar": {
+    "Artificial Star": {
       "id": 43,
-      "name": "ArtificialStar",
+      "name": "Artificial Star",
       "made_in": "AssemblingMachine",
       "time": 30.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 20
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 20
         },
         {
-          "item": "AnnihilationConstraintSphere",
+          "item": "Annihilation Constraint Sphere",
           "count": 10
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 10
         }
       ],
       "results": [
         {
-          "item": "ArtificialStar",
+          "item": "Artificial Star",
           "count": 1
         }
       ],
@@ -2847,9 +3031,9 @@
       "unlocked_by": "Tech1144",
       "tier_color": "Green"
     },
-    "AntimatterFuelRod": {
+    "Antimatter Fuel Rod": {
       "id": 44,
-      "name": "AntimatterFuelRod",
+      "name": "Antimatter Fuel Rod",
       "made_in": "AssemblingMachine",
       "time": 24.0,
       "ingredients": [
@@ -2862,17 +3046,17 @@
           "count": 12
         },
         {
-          "item": "AnnihilationConstraintSphere",
+          "item": "Annihilation Constraint Sphere",
           "count": 1
         },
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "AntimatterFuelRod",
+          "item": "Antimatter Fuel Rod",
           "count": 2
         }
       ],
@@ -2880,14 +3064,14 @@
       "unlocked_by": "Tech1145",
       "tier_color": "Green"
     },
-    "AssemblingMachineMK1": {
+    "Assembling Machine Mk.I": {
       "id": 45,
-      "name": "AssemblingMachineMK1",
+      "name": "Assembling Machine Mk.I",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 4
         },
         {
@@ -2895,13 +3079,13 @@
           "count": 8
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "AssemblingMachineMK1",
+          "item": "Assembling Machine Mk.I",
           "count": 1
         }
       ],
@@ -2909,14 +3093,14 @@
       "unlocked_by": "Tech1201",
       "tier_color": "None"
     },
-    "AssemblingMachineMK2": {
+    "Assembling Machine Mk.II": {
       "id": 46,
-      "name": "AssemblingMachineMK2",
+      "name": "Assembling Machine Mk.II",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "AssemblingMachineMK1",
+          "item": "Assembling Machine Mk.I",
           "count": 1
         },
         {
@@ -2930,7 +3114,7 @@
       ],
       "results": [
         {
-          "item": "AssemblingMachineMK2",
+          "item": "Assembling Machine Mk.II",
           "count": 1
         }
       ],
@@ -2938,28 +3122,28 @@
       "unlocked_by": "Tech1202",
       "tier_color": "Red"
     },
-    "AssemblingMachineMK3": {
+    "Assembling Machine Mk.III": {
       "id": 47,
-      "name": "AssemblingMachineMK3",
+      "name": "Assembling Machine Mk.III",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "AssemblingMachineMK2",
+          "item": "Assembling Machine Mk.II",
           "count": 1
         },
         {
-          "item": "ParticleBroadband",
+          "item": "Particle Broadband",
           "count": 8
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "AssemblingMachineMK3",
+          "item": "Assembling Machine Mk.III",
           "count": 1
         }
       ],
@@ -2967,22 +3151,22 @@
       "unlocked_by": "Tech1203",
       "tier_color": "Purple"
     },
-    "MiningMachine": {
+    "Mining Machine": {
       "id": 48,
-      "name": "MiningMachine",
+      "name": "Mining Machine",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 4
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 2
         },
         {
@@ -2992,7 +3176,7 @@
       ],
       "results": [
         {
-          "item": "MiningMachine",
+          "item": "Mining Machine",
           "count": 1
         }
       ],
@@ -3000,32 +3184,32 @@
       "unlocked_by": "Tech1001",
       "tier_color": "None"
     },
-    "WaterPump": {
+    "Water Pump": {
       "id": 49,
-      "name": "WaterPump",
+      "name": "Water Pump",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 8
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 4
         },
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 4
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "WaterPump",
+          "item": "Water Pump",
           "count": 1
         }
       ],
@@ -3033,24 +3217,24 @@
       "unlocked_by": "Tech1120",
       "tier_color": "Blue"
     },
-    "CircuitBoard": {
+    "Circuit Board": {
       "id": 50,
-      "name": "CircuitBoard",
+      "name": "Circuit Board",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         }
       ],
@@ -3065,11 +3249,11 @@
       "time": 3.0,
       "ingredients": [
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "MicrocrystallineComponent",
+          "item": "Microcrystalline Component",
           "count": 2
         }
       ],
@@ -3083,9 +3267,9 @@
       "unlocked_by": "Tech1302",
       "tier_color": "Blue"
     },
-    "QuantumChip": {
+    "Quantum Chip": {
       "id": 52,
-      "name": "QuantumChip",
+      "name": "Quantum Chip",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -3094,13 +3278,13 @@
           "count": 2
         },
         {
-          "item": "PlaneFilter",
+          "item": "Plane Filter",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 1
         }
       ],
@@ -3108,24 +3292,24 @@
       "unlocked_by": "Tech1303",
       "tier_color": "Purple"
     },
-    "MicrocrystallineComponent": {
+    "Microcrystalline Component": {
       "id": 53,
-      "name": "MicrocrystallineComponent",
+      "name": "Microcrystalline Component",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 2
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "MicrocrystallineComponent",
+          "item": "Microcrystalline Component",
           "count": 1
         }
       ],
@@ -3133,9 +3317,9 @@
       "unlocked_by": "Tech1311",
       "tier_color": "Blue"
     },
-    "OrganicCrystalFromWood": {
+    "Organic Crystal (original)": {
       "id": 54,
-      "name": "OrganicCrystalFromWood",
+      "name": "Organic Crystal (original)",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -3144,7 +3328,7 @@
           "count": 20
         },
         {
-          "item": "PlantFuel",
+          "item": "Plant Fuel",
           "count": 30
         },
         {
@@ -3154,7 +3338,7 @@
       ],
       "results": [
         {
-          "item": "OrganicCrystal",
+          "item": "Organic Crystal",
           "count": 1
         }
       ],
@@ -3162,9 +3346,9 @@
       "unlocked_by": "Tech1122",
       "tier_color": "Red"
     },
-    "InformationMatrix": {
+    "Information Matrix": {
       "id": 55,
-      "name": "InformationMatrix",
+      "name": "Information Matrix",
       "made_in": "MatrixLab",
       "time": 10.0,
       "ingredients": [
@@ -3173,13 +3357,13 @@
           "count": 2
         },
         {
-          "item": "ParticleBroadband",
+          "item": "Particle Broadband",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "InformationMatrix",
+          "item": "Information Matrix",
           "count": 1
         }
       ],
@@ -3187,32 +3371,32 @@
       "unlocked_by": "Tech1312",
       "tier_color": "Red"
     },
-    "ArcSmelter": {
+    "Arc Smelter": {
       "id": 56,
-      "name": "ArcSmelter",
+      "name": "Arc Smelter",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 4
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 2
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 4
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "ArcSmelter",
+          "item": "Arc Smelter",
           "count": 1
         }
       ],
@@ -3220,14 +3404,14 @@
       "unlocked_by": "Tech1401",
       "tier_color": "None"
     },
-    "GlassSmelting": {
+    "Glass Smelting": {
       "id": 57,
-      "name": "GlassSmelting",
+      "name": "Glass Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "StoneOre",
+          "item": "Stone",
           "count": 2
         }
       ],
@@ -3241,14 +3425,14 @@
       "unlocked_by": "Tech1401",
       "tier_color": "None"
     },
-    "XRayCracking": {
+    "X-ray Cracking": {
       "id": 58,
-      "name": "XRayCracking",
+      "name": "X-ray Cracking",
       "made_in": "OilRefinery",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 1
         },
         {
@@ -3262,7 +3446,7 @@
           "count": 3
         },
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 1
         }
       ],
@@ -3270,20 +3454,20 @@
       "unlocked_by": "Tech1103",
       "tier_color": "Red"
     },
-    "SiliconSmelting": {
+    "High-purity Silicon Smelting": {
       "id": 59,
-      "name": "SiliconSmelting",
+      "name": "High-purity Silicon Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "SiliconOre",
+          "item": "Silicon Ore",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 1
         }
       ],
@@ -3291,14 +3475,14 @@
       "unlocked_by": "Tech1402",
       "tier_color": "Blue"
     },
-    "DiamondFromGraphite": {
+    "Diamond Smelting": {
       "id": 60,
-      "name": "DiamondFromGraphite",
+      "name": "Diamond Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 1
         }
       ],
@@ -3312,14 +3496,14 @@
       "unlocked_by": "Tech1403",
       "tier_color": "Red"
     },
-    "DiamondFromKimberlite": {
+    "Diamond (advanced)": {
       "id": 61,
-      "name": "DiamondFromKimberlite",
+      "name": "Diamond (advanced)",
       "made_in": "Smelter",
       "time": 1.5,
       "ingredients": [
         {
-          "item": "Kimberlite",
+          "item": "Kimberlite Ore",
           "count": 1
         }
       ],
@@ -3333,20 +3517,20 @@
       "unlocked_by": "Tech1403",
       "tier_color": "Red"
     },
-    "CrystalSiliconFromFractal": {
+    "Crystal Silicon (advanced)": {
       "id": 62,
-      "name": "CrystalSiliconFromFractal",
+      "name": "Crystal Silicon (advanced)",
       "made_in": "AssemblingMachine",
       "time": 1.5,
       "ingredients": [
         {
-          "item": "FractalSilicon",
+          "item": "Fractal Silicon",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 2
         }
       ],
@@ -3354,14 +3538,14 @@
       "unlocked_by": "Tech1133",
       "tier_color": "Yellow"
     },
-    "SteelSmelting": {
+    "Steel Smelting": {
       "id": 63,
-      "name": "SteelSmelting",
+      "name": "Steel Smelting",
       "made_in": "Smelter",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 3
         }
       ],
@@ -3375,18 +3559,18 @@
       "unlocked_by": "Tech1411",
       "tier_color": "Blue"
     },
-    "ThermalPowerPlant": {
+    "Thermal Power Plant": {
       "id": 64,
-      "name": "ThermalPowerPlant",
+      "name": "Thermal Power Plant",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 10
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 4
         },
         {
@@ -3394,13 +3578,13 @@
           "count": 4
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "ThermalPowerPlant",
+          "item": "Thermal Power Plant",
           "count": 1
         }
       ],
@@ -3408,20 +3592,20 @@
       "unlocked_by": "Tech1412",
       "tier_color": "Blue"
     },
-    "TitaniumSmelting": {
+    "Titanium Ingot Smelting": {
       "id": 65,
-      "name": "TitaniumSmelting",
+      "name": "Titanium Ingot Smelting",
       "made_in": "Smelter",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "TitaniumOre",
+          "item": "Titanium Ore",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 1
         }
       ],
@@ -3429,14 +3613,14 @@
       "unlocked_by": "Tech1413",
       "tier_color": "Red"
     },
-    "TitaniumAlloy": {
+    "Titanium Alloy Smelting": {
       "id": 66,
-      "name": "TitaniumAlloy",
+      "name": "Titanium Alloy Smelting",
       "made_in": "Smelter",
       "time": 12.0,
       "ingredients": [
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 4
         },
         {
@@ -3444,13 +3628,13 @@
           "count": 4
         },
         {
-          "item": "SulfuricAcid",
+          "item": "Sulfuric Acid",
           "count": 8
         }
       ],
       "results": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 4
         }
       ],
@@ -3458,28 +3642,28 @@
       "unlocked_by": "Tech1414",
       "tier_color": "Yellow"
     },
-    "SolarPanel": {
+    "Solar Panel": {
       "id": 67,
-      "name": "SolarPanel",
+      "name": "Solar Panel",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 10
         },
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 10
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 5
         }
       ],
       "results": [
         {
-          "item": "SolarPanel",
+          "item": "Solar Panel",
           "count": 1
         }
       ],
@@ -3487,9 +3671,9 @@
       "unlocked_by": "Tech1501",
       "tier_color": "Blue"
     },
-    "PhotonCombinerFromPrism": {
+    "Photon Combiner": {
       "id": 68,
-      "name": "PhotonCombinerFromPrism",
+      "name": "Photon Combiner",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
@@ -3498,13 +3682,13 @@
           "count": 2
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 1
         }
       ],
@@ -3512,24 +3696,24 @@
       "unlocked_by": "Tech1502",
       "tier_color": "Red"
     },
-    "PhotonCombinerFromCrystal": {
+    "Photon Combiner (advanced)": {
       "id": 69,
-      "name": "PhotonCombinerFromCrystal",
+      "name": "Photon Combiner (advanced)",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "OpticalGratingCrystal",
+          "item": "Grating Crystal",
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 1
         }
       ],
@@ -3537,9 +3721,9 @@
       "unlocked_by": "Tech1502",
       "tier_color": "Red"
     },
-    "SolarSail": {
+    "Solar Sail": {
       "id": 70,
-      "name": "SolarSail",
+      "name": "Solar Sail",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
@@ -3548,13 +3732,13 @@
           "count": 1
         },
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SolarSail",
+          "item": "Solar Sail",
           "count": 2
         }
       ],
@@ -3562,9 +3746,9 @@
       "unlocked_by": "Tech1503",
       "tier_color": "Red"
     },
-    "EMRailEjector": {
+    "EM-Rail Ejector": {
       "id": 71,
-      "name": "EMRailEjector",
+      "name": "EM-Rail Ejector",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -3581,13 +3765,13 @@
           "count": 5
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 10
         }
       ],
       "results": [
         {
-          "item": "EMRailEjector",
+          "item": "EM-Rail Ejector",
           "count": 1
         }
       ],
@@ -3595,9 +3779,9 @@
       "unlocked_by": "Tech1503",
       "tier_color": "Red"
     },
-    "RayReceiver": {
+    "Ray Receiver": {
       "id": 72,
-      "name": "RayReceiver",
+      "name": "Ray Receiver",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
@@ -3606,11 +3790,11 @@
           "count": 20
         },
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 20
         },
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 10
         },
         {
@@ -3618,13 +3802,13 @@
           "count": 5
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 20
         }
       ],
       "results": [
         {
-          "item": "RayReceiver",
+          "item": "Ray Receiver",
           "count": 1
         }
       ],
@@ -3632,28 +3816,28 @@
       "unlocked_by": "Tech1504",
       "tier_color": "Red"
     },
-    "SatelliteSubstationFromSatelliteSubstationAndSuperMagneticRingAndFrameMaterial": {
+    "Satellite Substation": {
       "id": 73,
-      "name": "SatelliteSubstationFromSatelliteSubstationAndSuperMagneticRingAndFrameMaterial",
+      "name": "Satellite Substation",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "SatelliteSubstation",
+          "item": "Wireless Power Tower",
           "count": 1
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 10
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "SatelliteSubstation",
+          "item": "Satellite Substation",
           "count": 1
         }
       ],
@@ -3661,14 +3845,14 @@
       "unlocked_by": "Tech1712",
       "tier_color": "Yellow"
     },
-    "DiracInversion": {
+    "Mass-energy Storage": {
       "id": 74,
-      "name": "DiracInversion",
+      "name": "Mass-energy Storage",
       "made_in": "MiniatureParticleCollider",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "CriticalPhoton",
+          "item": "Critical Photon",
           "count": 2
         }
       ],
@@ -3686,30 +3870,30 @@
       "unlocked_by": "Tech1506",
       "tier_color": "Green"
     },
-    "UniverseMatrix": {
+    "Universe Matrix": {
       "id": 75,
-      "name": "UniverseMatrix",
+      "name": "Universe Matrix",
       "made_in": "MatrixLab",
       "time": 15.0,
       "ingredients": [
         {
-          "item": "ElectromagneticMatrix",
+          "item": "Electromagnetic Matrix",
           "count": 1
         },
         {
-          "item": "EnergyMatrix",
+          "item": "Energy Matrix",
           "count": 1
         },
         {
-          "item": "StructureMatrix",
+          "item": "Structure Matrix",
           "count": 1
         },
         {
-          "item": "InformationMatrix",
+          "item": "Information Matrix",
           "count": 1
         },
         {
-          "item": "GravityMatrix",
+          "item": "Gravity Matrix",
           "count": 1
         },
         {
@@ -3719,7 +3903,7 @@
       ],
       "results": [
         {
-          "item": "UniverseMatrix",
+          "item": "Universe Matrix",
           "count": 1
         }
       ],
@@ -3734,15 +3918,15 @@
       "time": 3.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 6
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         },
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 3
         }
       ],
@@ -3756,14 +3940,14 @@
       "unlocked_by": "Tech1511",
       "tier_color": "Red"
     },
-    "EnergyExchanger": {
+    "Energy Exchanger": {
       "id": 77,
-      "name": "EnergyExchanger",
+      "name": "Energy Exchanger",
       "made_in": "AssemblingMachine",
       "time": 15.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 40
         },
         {
@@ -3775,13 +3959,13 @@
           "count": 40
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 8
         }
       ],
       "results": [
         {
-          "item": "EnergyExchanger",
+          "item": "Energy Exchanger",
           "count": 1
         }
       ],
@@ -3789,20 +3973,20 @@
       "unlocked_by": "Tech1512",
       "tier_color": "Yellow"
     },
-    "SpaceWarperFromLens": {
+    "Space Warper": {
       "id": 78,
-      "name": "SpaceWarperFromLens",
+      "name": "Space Warper",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "GravitonLens",
+          "item": "Graviton Lens",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SpaceWarper",
+          "item": "Space Warper",
           "count": 1
         }
       ],
@@ -3810,20 +3994,20 @@
       "unlocked_by": "Tech1704",
       "tier_color": "Yellow"
     },
-    "SpaceWarperFromMatrix": {
+    "Space Warper (advanced)": {
       "id": 79,
-      "name": "SpaceWarperFromMatrix",
+      "name": "Space Warper (advanced)",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "GravityMatrix",
+          "item": "Gravity Matrix",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SpaceWarper",
+          "item": "Space Warper",
           "count": 8
         }
       ],
@@ -3831,28 +4015,28 @@
       "unlocked_by": "Tech1705",
       "tier_color": "Yellow"
     },
-    "FrameMaterial": {
+    "Frame Material": {
       "id": 80,
-      "name": "FrameMaterial",
+      "name": "Frame Material",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 4
         },
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 1
         },
         {
-          "item": "HighPuritySilicon",
+          "item": "High-purity Silicon",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 1
         }
       ],
@@ -3860,18 +4044,18 @@
       "unlocked_by": "Tech1521",
       "tier_color": "Yellow"
     },
-    "DysonSphereComponent": {
+    "Dyson Sphere Component": {
       "id": 81,
-      "name": "DysonSphereComponent",
+      "name": "Dyson Sphere Component",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 3
         },
         {
-          "item": "SolarSail",
+          "item": "Solar Sail",
           "count": 3
         },
         {
@@ -3881,7 +4065,7 @@
       ],
       "results": [
         {
-          "item": "DysonSphereComponent",
+          "item": "Dyson Sphere Component",
           "count": 1
         }
       ],
@@ -3889,32 +4073,32 @@
       "unlocked_by": "Tech1521",
       "tier_color": "Yellow"
     },
-    "VerticalLaunchingSilo": {
+    "Vertical Launching Silo": {
       "id": 82,
-      "name": "VerticalLaunchingSilo",
+      "name": "Vertical Launching Silo",
       "made_in": "AssemblingMachine",
       "time": 30.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 80
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 30
         },
         {
-          "item": "GravitonLens",
+          "item": "Graviton Lens",
           "count": 20
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 10
         }
       ],
       "results": [
         {
-          "item": "VerticalLaunchingSilo",
+          "item": "Vertical Launching Silo",
           "count": 1
         }
       ],
@@ -3922,28 +4106,28 @@
       "unlocked_by": "Tech1522",
       "tier_color": "Purple"
     },
-    "Rocket": {
+    "Small Carrier Rocket": {
       "id": 83,
-      "name": "Rocket",
+      "name": "Small Carrier Rocket",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "DysonSphereComponent",
+          "item": "Dyson Sphere Component",
           "count": 2
         },
         {
-          "item": "DeuteronFuelRod",
+          "item": "Deuteron Fuel Rod",
           "count": 4
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "Rocket",
+          "item": "Small Carrier Rocket",
           "count": 1
         }
       ],
@@ -3951,14 +4135,14 @@
       "unlocked_by": "Tech1522",
       "tier_color": "Purple"
     },
-    "ConveyorMK1": {
+    "Conveyor Belt Mk.I": {
       "id": 84,
-      "name": "ConveyorMK1",
+      "name": "Conveyor Belt Mk.I",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
@@ -3968,7 +4152,7 @@
       ],
       "results": [
         {
-          "item": "ConveyorMK1",
+          "item": "Conveyor Belt Mk.I",
           "count": 3
         }
       ],
@@ -3976,24 +4160,24 @@
       "unlocked_by": "Tech1601",
       "tier_color": "None"
     },
-    "InserterMK1": {
+    "Sorter Mk.I": {
       "id": 85,
-      "name": "InserterMK1",
+      "name": "Sorter Mk.I",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "InserterMK1",
+          "item": "Sorter Mk.I",
           "count": 1
         }
       ],
@@ -4001,24 +4185,24 @@
       "unlocked_by": "Tech1601",
       "tier_color": "None"
     },
-    "StorageMK1": {
+    "Depot Mk.I": {
       "id": 86,
-      "name": "StorageMK1",
+      "name": "Depot Mk.I",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 4
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "StorageMK1",
+          "item": "Depot Mk.I",
           "count": 1
         }
       ],
@@ -4033,7 +4217,7 @@
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 3
         },
         {
@@ -4041,7 +4225,7 @@
           "count": 2
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 1
         }
       ],
@@ -4055,24 +4239,24 @@
       "unlocked_by": "Tech1602",
       "tier_color": "Blue"
     },
-    "InserterMK2": {
+    "Sorter Mk.II": {
       "id": 88,
-      "name": "InserterMK2",
+      "name": "Sorter Mk.II",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "InserterMK1",
+          "item": "Sorter Mk.I",
           "count": 2
         },
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "InserterMK2",
+          "item": "Sorter Mk.II",
           "count": 2
         }
       ],
@@ -4080,24 +4264,24 @@
       "unlocked_by": "Tech1602",
       "tier_color": "Blue"
     },
-    "ConveyorMK2": {
+    "Conveyor Belt Mk.II": {
       "id": 89,
-      "name": "ConveyorMK2",
+      "name": "Conveyor Belt Mk.II",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "ConveyorMK1",
+          "item": "Conveyor Belt Mk.I",
           "count": 3
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "ConveyorMK2",
+          "item": "Conveyor Belt Mk.II",
           "count": 3
         }
       ],
@@ -4105,24 +4289,24 @@
       "unlocked_by": "Tech1603",
       "tier_color": "Red"
     },
-    "InserterMK3": {
+    "Sorter Mk.III": {
       "id": 90,
-      "name": "InserterMK3",
+      "name": "Sorter Mk.III",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "InserterMK2",
+          "item": "Sorter Mk.II",
           "count": 2
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "InserterMK3",
+          "item": "Sorter Mk.III",
           "count": 2
         }
       ],
@@ -4130,9 +4314,9 @@
       "unlocked_by": "Tech1603",
       "tier_color": "Red"
     },
-    "StorageMK2": {
+    "Depot Mk.II": {
       "id": 91,
-      "name": "StorageMK2",
+      "name": "Depot Mk.II",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
@@ -4141,13 +4325,13 @@
           "count": 8
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 8
         }
       ],
       "results": [
         {
-          "item": "StorageMK2",
+          "item": "Depot Mk.II",
           "count": 1
         }
       ],
@@ -4155,18 +4339,18 @@
       "unlocked_by": "Tech1603",
       "tier_color": "Red"
     },
-    "ConveyorMK3": {
+    "Conveyor Belt Mk.III": {
       "id": 92,
-      "name": "ConveyorMK3",
+      "name": "Conveyor Belt Mk.III",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "ConveyorMK2",
+          "item": "Conveyor Belt Mk.II",
           "count": 3
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         },
         {
@@ -4176,7 +4360,7 @@
       ],
       "results": [
         {
-          "item": "ConveyorMK3",
+          "item": "Conveyor Belt Mk.III",
           "count": 3
         }
       ],
@@ -4184,9 +4368,9 @@
       "unlocked_by": "Tech1604",
       "tier_color": "Red"
     },
-    "PlanetaryLogisticsStation": {
+    "Planetary Logistics Station": {
       "id": 93,
-      "name": "PlanetaryLogisticsStation",
+      "name": "Planetary Logistics Station",
       "made_in": "AssemblingMachine",
       "time": 20.0,
       "ingredients": [
@@ -4195,7 +4379,7 @@
           "count": 40
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 40
         },
         {
@@ -4203,13 +4387,13 @@
           "count": 40
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 20
         }
       ],
       "results": [
         {
-          "item": "PlanetaryLogisticsStation",
+          "item": "Planetary Logistics Station",
           "count": 1
         }
       ],
@@ -4217,14 +4401,14 @@
       "unlocked_by": "Tech1604",
       "tier_color": "Red"
     },
-    "LogisticsDrone": {
+    "Logistics Drone": {
       "id": 94,
-      "name": "LogisticsDrone",
+      "name": "Logistics Drone",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 5
         },
         {
@@ -4238,7 +4422,7 @@
       ],
       "results": [
         {
-          "item": "LogisticsDrone",
+          "item": "Logistics Drone",
           "count": 1
         }
       ],
@@ -4246,28 +4430,28 @@
       "unlocked_by": "Tech1604",
       "tier_color": "Red"
     },
-    "InterstellarLogisticsStation": {
+    "Interstellar Logistics Station": {
       "id": 95,
-      "name": "InterstellarLogisticsStation",
+      "name": "Interstellar Logistics Station",
       "made_in": "AssemblingMachine",
       "time": 30.0,
       "ingredients": [
         {
-          "item": "PlanetaryLogisticsStation",
+          "item": "Planetary Logistics Station",
           "count": 1
         },
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 40
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 20
         }
       ],
       "results": [
         {
-          "item": "InterstellarLogisticsStation",
+          "item": "Interstellar Logistics Station",
           "count": 1
         }
       ],
@@ -4275,14 +4459,14 @@
       "unlocked_by": "Tech1605",
       "tier_color": "Yellow"
     },
-    "LogisticsVessel": {
+    "Interstellar Logistics Vessel": {
       "id": 96,
-      "name": "LogisticsVessel",
+      "name": "Interstellar Logistics Vessel",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 10
         },
         {
@@ -4290,13 +4474,13 @@
           "count": 10
         },
         {
-          "item": "ReinforcedThruster",
+          "item": "Reinforced Thruster",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "LogisticsVessel",
+          "item": "Interstellar Logistics Vessel",
           "count": 1
         }
       ],
@@ -4304,14 +4488,14 @@
       "unlocked_by": "Tech1605",
       "tier_color": "Yellow"
     },
-    "Motor": {
+    "Electric Motor": {
       "id": 97,
-      "name": "Motor",
+      "name": "Electric Motor",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
@@ -4319,13 +4503,13 @@
           "count": 1
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 1
         }
       ],
@@ -4333,24 +4517,24 @@
       "unlocked_by": "Tech1701",
       "tier_color": "Blue"
     },
-    "ElectromagneticTurbine": {
+    "Electromagnetic Turbine": {
       "id": 98,
-      "name": "ElectromagneticTurbine",
+      "name": "Electromagnetic Turbine",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 2
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         }
       ],
@@ -4358,18 +4542,18 @@
       "unlocked_by": "Tech1702",
       "tier_color": "Red"
     },
-    "ParticleContainerFromEMTurbine": {
+    "Particle Container": {
       "id": 99,
-      "name": "ParticleContainerFromEMTurbine",
+      "name": "Particle Container",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 2
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 2
         },
         {
@@ -4379,7 +4563,7 @@
       ],
       "results": [
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 1
         }
       ],
@@ -4387,24 +4571,24 @@
       "unlocked_by": "Tech1703",
       "tier_color": "Red"
     },
-    "ParticleContainer": {
+    "Particle Container (advanced)": {
       "id": 100,
-      "name": "ParticleContainer",
+      "name": "Particle Container (advanced)",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "MonopoleMagnet",
+          "item": "Unipolar Magnet",
           "count": 10
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 1
         }
       ],
@@ -4412,9 +4596,9 @@
       "unlocked_by": "Tech1703",
       "tier_color": "Red"
     },
-    "GravitonLens": {
+    "Graviton Lens": {
       "id": 101,
-      "name": "GravitonLens",
+      "name": "Graviton Lens",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -4423,13 +4607,13 @@
           "count": 4
         },
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "GravitonLens",
+          "item": "Graviton Lens",
           "count": 1
         }
       ],
@@ -4437,24 +4621,24 @@
       "unlocked_by": "Tech1704",
       "tier_color": "Yellow"
     },
-    "GravityMatrix": {
+    "Gravity Matrix": {
       "id": 102,
-      "name": "GravityMatrix",
+      "name": "Gravity Matrix",
       "made_in": "MatrixLab",
       "time": 24.0,
       "ingredients": [
         {
-          "item": "GravitonLens",
+          "item": "Graviton Lens",
           "count": 1
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "GravityMatrix",
+          "item": "Gravity Matrix",
           "count": 2
         }
       ],
@@ -4462,14 +4646,14 @@
       "unlocked_by": "Tech1705",
       "tier_color": "Yellow"
     },
-    "SuperMagneticRing": {
+    "Super-magnetic Ring": {
       "id": 103,
-      "name": "SuperMagneticRing",
+      "name": "Super-magnetic Ring",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 2
         },
         {
@@ -4477,13 +4661,13 @@
           "count": 3
         },
         {
-          "item": "EnergeticGraphite",
+          "item": "Energetic Graphite",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         }
       ],
@@ -4491,18 +4675,18 @@
       "unlocked_by": "Tech1711",
       "tier_color": "Red"
     },
-    "StrangeMatter": {
+    "Strange Matter": {
       "id": 104,
-      "name": "StrangeMatter",
+      "name": "Strange Matter",
       "made_in": "MiniatureParticleCollider",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 2
         },
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
@@ -4512,7 +4696,7 @@
       ],
       "results": [
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 1
         }
       ],
@@ -4527,11 +4711,11 @@
       "time": 3.0,
       "ingredients": [
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 1
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 2
         }
       ],
@@ -4545,20 +4729,20 @@
       "unlocked_by": "Tech1805",
       "tier_color": "Blue"
     },
-    "AccelerantMK1": {
+    "Proliferator Mk.I": {
       "id": 106,
-      "name": "AccelerantMK1",
+      "name": "Proliferator Mk.I",
       "made_in": "AssemblingMachine",
       "time": 0.5,
       "ingredients": [
         {
-          "item": "CoalOre",
+          "item": "Coal",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "AccelerantMK1",
+          "item": "Proliferator Mk.I",
           "count": 1
         }
       ],
@@ -4566,14 +4750,14 @@
       "unlocked_by": "Tech1151",
       "tier_color": "Blue"
     },
-    "AccelerantMK2": {
+    "Proliferator Mk.II": {
       "id": 107,
-      "name": "AccelerantMK2",
+      "name": "Proliferator Mk.II",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "AccelerantMK1",
+          "item": "Proliferator Mk.I",
           "count": 2
         },
         {
@@ -4583,7 +4767,7 @@
       ],
       "results": [
         {
-          "item": "AccelerantMK2",
+          "item": "Proliferator Mk.II",
           "count": 1
         }
       ],
@@ -4591,24 +4775,24 @@
       "unlocked_by": "Tech1152",
       "tier_color": "Red"
     },
-    "AccelerantMK3": {
+    "Proliferator Mk.III": {
       "id": 108,
-      "name": "AccelerantMK3",
+      "name": "Proliferator Mk.III",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "AccelerantMK2",
+          "item": "Proliferator Mk.II",
           "count": 2
         },
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "AccelerantMK3",
+          "item": "Proliferator Mk.III",
           "count": 1
         }
       ],
@@ -4616,9 +4800,9 @@
       "unlocked_by": "Tech1153",
       "tier_color": "Yellow"
     },
-    "SprayCoater": {
+    "Spray Coater": {
       "id": 109,
-      "name": "SprayCoater",
+      "name": "Spray Coater",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
@@ -4627,21 +4811,21 @@
           "count": 4
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 2
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "MicrocrystallineComponent",
+          "item": "Microcrystalline Component",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "SprayCoater",
+          "item": "Spray Coater",
           "count": 1
         }
       ],
@@ -4660,7 +4844,7 @@
           "count": 8
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 4
         },
         {
@@ -4682,32 +4866,32 @@
       "unlocked_by": "Tech1134",
       "tier_color": "Red"
     },
-    "OrbitalCollector": {
+    "Orbital Collector": {
       "id": 111,
-      "name": "OrbitalCollector",
+      "name": "Orbital Collector",
       "made_in": "AssemblingMachine",
       "time": 30.0,
       "ingredients": [
         {
-          "item": "InterstellarLogisticsStation",
+          "item": "Interstellar Logistics Station",
           "count": 1
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 50
         },
         {
-          "item": "ReinforcedThruster",
+          "item": "Reinforced Thruster",
           "count": 20
         },
         {
-          "item": "FullAccumulator",
+          "item": "Accumulator (full)",
           "count": 20
         }
       ],
       "results": [
         {
-          "item": "OrbitalCollector",
+          "item": "Orbital Collector",
           "count": 1
         }
       ],
@@ -4722,7 +4906,7 @@
       "time": 1.0,
       "ingredients": [
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 3
         },
         {
@@ -4740,22 +4924,22 @@
       "unlocked_by": "Tech1415",
       "tier_color": "Blue"
     },
-    "MiniFusionPowerStation": {
+    "Mini Fusion Power Plant": {
       "id": 113,
-      "name": "MiniFusionPowerStation",
+      "name": "Mini Fusion Power Plant",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 12
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 10
         },
         {
-          "item": "CarbonNanotube",
+          "item": "Carbon Nanotube",
           "count": 8
         },
         {
@@ -4765,7 +4949,7 @@
       ],
       "results": [
         {
-          "item": "MiniFusionPowerStation",
+          "item": "Mini Fusion Power Plant",
           "count": 1
         }
       ],
@@ -4773,18 +4957,18 @@
       "unlocked_by": "Tech1416",
       "tier_color": "Yellow"
     },
-    "FluidStorageTank": {
+    "Storage Tank": {
       "id": 114,
-      "name": "FluidStorageTank",
+      "name": "Storage Tank",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 8
         },
         {
-          "item": "Stone",
+          "item": "Stone Brick",
           "count": 4
         },
         {
@@ -4794,7 +4978,7 @@
       ],
       "results": [
         {
-          "item": "FluidStorageTank",
+          "item": "Storage Tank",
           "count": 1
         }
       ],
@@ -4802,9 +4986,9 @@
       "unlocked_by": "Tech1120",
       "tier_color": "Blue"
     },
-    "DeuteriumFractionating": {
+    "Deuterium Fractionation": {
       "id": 115,
-      "name": "DeuteriumFractionating",
+      "name": "Deuterium Fractionation",
       "made_in": "Fractionator",
       "time": 0.016666666666666666,
       "ingredients": [
@@ -4823,32 +5007,32 @@
       "unlocked_by": "Tech1134",
       "tier_color": "Red"
     },
-    "PlaneSmelter": {
+    "Plane Smelter": {
       "id": 116,
-      "name": "PlaneSmelter",
+      "name": "Plane Smelter",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "ArcSmelter",
+          "item": "Arc Smelter",
           "count": 1
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 5
         },
         {
-          "item": "PlaneFilter",
+          "item": "Plane Filter",
           "count": 4
         },
         {
-          "item": "MonopoleMagnet",
+          "item": "Unipolar Magnet",
           "count": 15
         }
       ],
       "results": [
         {
-          "item": "PlaneSmelter",
+          "item": "Plane Smelter",
           "count": 1
         }
       ],
@@ -4856,14 +5040,14 @@
       "unlocked_by": "Tech1417",
       "tier_color": "Purple"
     },
-    "TrafficMonitor": {
+    "Traffic Monitor": {
       "id": 117,
-      "name": "TrafficMonitor",
+      "name": "Traffic Monitor",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 3
         },
         {
@@ -4875,13 +5059,13 @@
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "TrafficMonitor",
+          "item": "Traffic Monitor",
           "count": 1
         }
       ],
@@ -4889,9 +5073,9 @@
       "unlocked_by": "Tech1602",
       "tier_color": "Blue"
     },
-    "GeothermalPowerStation": {
+    "Geothermal Power Station": {
       "id": 118,
-      "name": "GeothermalPowerStation",
+      "name": "Geothermal Power Station",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -4900,21 +5084,21 @@
           "count": 15
         },
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 20
         },
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 4
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "GeothermalPowerStation",
+          "item": "Geothermal Power Station",
           "count": 1
         }
       ],
@@ -4922,36 +5106,36 @@
       "unlocked_by": "Tech1513",
       "tier_color": "Red"
     },
-    "AdvancedMiningMachine": {
+    "Advanced Mining Machine": {
       "id": 119,
-      "name": "AdvancedMiningMachine",
+      "name": "Advanced Mining Machine",
       "made_in": "AssemblingMachine",
       "time": 20.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 20
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 10
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 10
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 4
         },
         {
-          "item": "OpticalGratingCrystal",
+          "item": "Grating Crystal",
           "count": 40
         }
       ],
       "results": [
         {
-          "item": "AdvancedMiningMachine",
+          "item": "Advanced Mining Machine",
           "count": 1
         }
       ],
@@ -4959,9 +5143,9 @@
       "unlocked_by": "Tech1304",
       "tier_color": "Green"
     },
-    "Piler": {
+    "Automatic Piler": {
       "id": 120,
-      "name": "Piler",
+      "name": "Automatic Piler",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
@@ -4974,7 +5158,7 @@
           "count": 4
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         },
         {
@@ -4984,7 +5168,7 @@
       ],
       "results": [
         {
-          "item": "Piler",
+          "item": "Automatic Piler",
           "count": 1
         }
       ],
@@ -4992,14 +5176,14 @@
       "unlocked_by": "Tech1607",
       "tier_color": "Yellow"
     },
-    "RefinedOilRefining": {
+    "Reformed Refinement": {
       "id": 121,
-      "name": "RefinedOilRefining",
+      "name": "Reformed Refinement",
       "made_in": "OilRefinery",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 2
         },
         {
@@ -5007,13 +5191,13 @@
           "count": 1
         },
         {
-          "item": "CoalOre",
+          "item": "Coal",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "RefinedOil",
+          "item": "Refined Oil",
           "count": 3
         }
       ],
@@ -5021,18 +5205,18 @@
       "unlocked_by": "Tech1104",
       "tier_color": "Red"
     },
-    "LogisticsDistributor": {
+    "Logistics Distributor": {
       "id": 122,
-      "name": "LogisticsDistributor",
+      "name": "Logistics Distributor",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 8
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 4
         },
         {
@@ -5042,7 +5226,7 @@
       ],
       "results": [
         {
-          "item": "LogisticsDistributor",
+          "item": "Logistics Distributor",
           "count": 1
         }
       ],
@@ -5050,14 +5234,14 @@
       "unlocked_by": "Tech1608",
       "tier_color": "Red"
     },
-    "LogisticsCourier": {
+    "Logistics Bot": {
       "id": 123,
-      "name": "LogisticsCourier",
+      "name": "Logistics Bot",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 2
         },
         {
@@ -5071,7 +5255,7 @@
       ],
       "results": [
         {
-          "item": "LogisticsCourier",
+          "item": "Logistics Bot",
           "count": 1
         }
       ],
@@ -5079,32 +5263,32 @@
       "unlocked_by": "Tech1608",
       "tier_color": "Red"
     },
-    "ChemicalPlantMK2": {
+    "Quantum Chemical Plant": {
       "id": 124,
-      "name": "ChemicalPlantMK2",
+      "name": "Quantum Chemical Plant",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "ChemicalPlant",
+          "item": "Chemical Plant",
           "count": 1
         },
         {
-          "item": "TitaniumGlass",
+          "item": "Titanium Glass",
           "count": 10
         },
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 3
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "ChemicalPlantMK2",
+          "item": "Quantum Chemical Plant",
           "count": 1
         }
       ],
@@ -5112,14 +5296,14 @@
       "unlocked_by": "Tech1305",
       "tier_color": "Purple"
     },
-    "GaussTurret": {
+    "Gauss Turret": {
       "id": 125,
-      "name": "GaussTurret",
+      "name": "Gauss Turret",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 8
         },
         {
@@ -5127,17 +5311,17 @@
           "count": 8
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "Electromagnet",
+          "item": "Magnetic Coil",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "GaussTurret",
+          "item": "Gauss Turret",
           "count": 1
         }
       ],
@@ -5145,9 +5329,9 @@
       "unlocked_by": "Tech1801",
       "tier_color": "Blue"
     },
-    "LaserTurret": {
+    "Laser Turret": {
       "id": 126,
-      "name": "LaserTurret",
+      "name": "Laser Turret",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -5156,21 +5340,21 @@
           "count": 9
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 6
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 6
         },
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 9
         }
       ],
       "results": [
         {
-          "item": "LaserTurret",
+          "item": "Laser Turret",
           "count": 1
         }
       ],
@@ -5178,9 +5362,9 @@
       "unlocked_by": "Tech1809",
       "tier_color": "Red"
     },
-    "CannonTurret": {
+    "Implosion Cannon": {
       "id": 127,
-      "name": "CannonTurret",
+      "name": "Implosion Cannon",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
@@ -5189,21 +5373,21 @@
           "count": 10
         },
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 8
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 10
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "CannonTurret",
+          "item": "Implosion Cannon",
           "count": 1
         }
       ],
@@ -5211,26 +5395,26 @@
       "unlocked_by": "Tech1807",
       "tier_color": "Red"
     },
-    "PlasmaTurret": {
+    "Plasma Turret": {
       "id": 128,
-      "name": "PlasmaTurret",
+      "name": "Plasma Turret",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 20
         },
         {
-          "item": "TitaniumGlass",
+          "item": "Titanium Glass",
           "count": 10
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 10
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 5
         },
         {
@@ -5240,7 +5424,7 @@
       ],
       "results": [
         {
-          "item": "PlasmaTurret",
+          "item": "Plasma Turret",
           "count": 1
         }
       ],
@@ -5248,9 +5432,9 @@
       "unlocked_by": "Tech1811",
       "tier_color": "Purple"
     },
-    "MissileTurret": {
+    "Missile Turret": {
       "id": 129,
-      "name": "MissileTurret",
+      "name": "Missile Turret",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -5259,11 +5443,11 @@
           "count": 8
         },
         {
-          "item": "Motor",
+          "item": "Electric Motor",
           "count": 6
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 12
         },
         {
@@ -5273,7 +5457,7 @@
       ],
       "results": [
         {
-          "item": "MissileTurret",
+          "item": "Missile Turret",
           "count": 1
         }
       ],
@@ -5281,18 +5465,18 @@
       "unlocked_by": "Tech1806",
       "tier_color": "Blue"
     },
-    "DisturbTurret": {
+    "Jammer Tower": {
       "id": 130,
-      "name": "DisturbTurret",
+      "name": "Jammer Tower",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 12
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 9
         },
         {
@@ -5306,7 +5490,7 @@
       ],
       "results": [
         {
-          "item": "DisturbTurret",
+          "item": "Jammer Tower",
           "count": 1
         }
       ],
@@ -5314,14 +5498,14 @@
       "unlocked_by": "Tech1810",
       "tier_color": "Red"
     },
-    "SignalTower": {
+    "Signal Tower": {
       "id": 131,
-      "name": "SignalTower",
+      "name": "Signal Tower",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "SatelliteSubstation",
+          "item": "Wireless Power Tower",
           "count": 2
         },
         {
@@ -5329,13 +5513,13 @@
           "count": 12
         },
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 6
         }
       ],
       "results": [
         {
-          "item": "SignalTower",
+          "item": "Signal Tower",
           "count": 1
         }
       ],
@@ -5343,9 +5527,9 @@
       "unlocked_by": "Tech1808",
       "tier_color": "Red"
     },
-    "ShieldGenerator": {
+    "Planetary Shield Generator": {
       "id": 132,
-      "name": "ShieldGenerator",
+      "name": "Planetary Shield Generator",
       "made_in": "AssemblingMachine",
       "time": 10.0,
       "ingredients": [
@@ -5354,21 +5538,21 @@
           "count": 20
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 20
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 5
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 5
         }
       ],
       "results": [
         {
-          "item": "ShieldGenerator",
+          "item": "Planetary Shield Generator",
           "count": 1
         }
       ],
@@ -5376,20 +5560,20 @@
       "unlocked_by": "Tech1809",
       "tier_color": "Red"
     },
-    "CombustiveUnit": {
+    "Combustible Unit": {
       "id": 133,
-      "name": "CombustiveUnit",
+      "name": "Combustible Unit",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "CoalOre",
+          "item": "Coal",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "CombustiveUnit",
+          "item": "Combustible Unit",
           "count": 1
         }
       ],
@@ -5397,14 +5581,14 @@
       "unlocked_by": "Tech1802",
       "tier_color": "Blue"
     },
-    "ExplosiveUnit": {
+    "Explosive Unit": {
       "id": 134,
-      "name": "ExplosiveUnit",
+      "name": "Explosive Unit",
       "made_in": "ChemicalPlant",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "CombustiveUnit",
+          "item": "Combustible Unit",
           "count": 2
         },
         {
@@ -5412,13 +5596,13 @@
           "count": 2
         },
         {
-          "item": "SulfuricAcid",
+          "item": "Sulfuric Acid",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "ExplosiveUnit",
+          "item": "Explosive Unit",
           "count": 2
         }
       ],
@@ -5426,28 +5610,28 @@
       "unlocked_by": "Tech1803",
       "tier_color": "Red"
     },
-    "CrystalExplosive": {
+    "Crystal Explosive Unit": {
       "id": 135,
-      "name": "CrystalExplosive",
+      "name": "Crystal Explosive Unit",
       "made_in": "ChemicalPlant",
       "time": 24.0,
       "ingredients": [
         {
-          "item": "ExplosiveUnit",
+          "item": "Explosive Unit",
           "count": 8
         },
         {
-          "item": "CasimirCrystal",
+          "item": "Casimir Crystal",
           "count": 1
         },
         {
-          "item": "CrystalSilicon",
+          "item": "Crystal Silicon",
           "count": 8
         }
       ],
       "results": [
         {
-          "item": "CrystalExplosive",
+          "item": "Crystal Explosive Unit",
           "count": 8
         }
       ],
@@ -5455,20 +5639,20 @@
       "unlocked_by": "Tech1804",
       "tier_color": "Purple"
     },
-    "Bullet": {
+    "Magnum Ammo Box": {
       "id": 136,
-      "name": "Bullet",
+      "name": "Magnum Ammo Box",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "Bullet",
+          "item": "Magnum Ammo Box",
           "count": 1
         }
       ],
@@ -5476,24 +5660,24 @@
       "unlocked_by": "Tech1801",
       "tier_color": "Blue"
     },
-    "TitaniumBullet": {
+    "Titanium Ammo Box": {
       "id": 137,
-      "name": "TitaniumBullet",
+      "name": "Titanium Ammo Box",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "Bullet",
+          "item": "Magnum Ammo Box",
           "count": 1
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "TitaniumBullet",
+          "item": "Titanium Ammo Box",
           "count": 1
         }
       ],
@@ -5501,24 +5685,24 @@
       "unlocked_by": "Tech1812",
       "tier_color": "Red"
     },
-    "SuperAlloyBullet": {
+    "Superalloy Ammo Box": {
       "id": 138,
-      "name": "SuperAlloyBullet",
+      "name": "Superalloy Ammo Box",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "TitaniumBullet",
+          "item": "Titanium Ammo Box",
           "count": 1
         },
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SuperAlloyBullet",
+          "item": "Superalloy Ammo Box",
           "count": 1
         }
       ],
@@ -5526,24 +5710,24 @@
       "unlocked_by": "Tech1813",
       "tier_color": "Yellow"
     },
-    "CannonShell": {
+    "Shell Set": {
       "id": 139,
-      "name": "CannonShell",
+      "name": "Shell Set",
       "made_in": "AssemblingMachine",
       "time": 1.5,
       "ingredients": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 9
         },
         {
-          "item": "CombustiveUnit",
+          "item": "Combustible Unit",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "CannonShell",
+          "item": "Shell Set",
           "count": 1
         }
       ],
@@ -5551,28 +5735,28 @@
       "unlocked_by": "Tech1807",
       "tier_color": "Red"
     },
-    "HighExplosiveShell": {
+    "High-Explosive Shell Set": {
       "id": 140,
-      "name": "HighExplosiveShell",
+      "name": "High-Explosive Shell Set",
       "made_in": "AssemblingMachine",
       "time": 3.0,
       "ingredients": [
         {
-          "item": "CannonShell",
+          "item": "Shell Set",
           "count": 1
         },
         {
-          "item": "TitaniumIngot",
+          "item": "Titanium Ingot",
           "count": 6
         },
         {
-          "item": "ExplosiveUnit",
+          "item": "Explosive Unit",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "HighExplosiveShell",
+          "item": "High-Explosive Shell Set",
           "count": 1
         }
       ],
@@ -5580,28 +5764,28 @@
       "unlocked_by": "Tech1814",
       "tier_color": "Red"
     },
-    "CrystalShell": {
+    "Crystal Shell Set": {
       "id": 141,
-      "name": "CrystalShell",
+      "name": "Crystal Shell Set",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "HighExplosiveShell",
+          "item": "High-Explosive Shell Set",
           "count": 1
         },
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 3
         },
         {
-          "item": "CrystalExplosive",
+          "item": "Crystal Explosive Unit",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "CrystalShell",
+          "item": "Crystal Shell Set",
           "count": 1
         }
       ],
@@ -5609,9 +5793,9 @@
       "unlocked_by": "Tech1816",
       "tier_color": "Purple"
     },
-    "PlasmaCapsule": {
+    "Plasma Capsule": {
       "id": 142,
-      "name": "PlasmaCapsule",
+      "name": "Plasma Capsule",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
@@ -5630,7 +5814,7 @@
       ],
       "results": [
         {
-          "item": "PlasmaCapsule",
+          "item": "Plasma Capsule",
           "count": 1
         }
       ],
@@ -5638,18 +5822,18 @@
       "unlocked_by": "Tech1811",
       "tier_color": "Purple"
     },
-    "AntimatterCapsule": {
+    "Antimatter Capsule": {
       "id": 143,
-      "name": "AntimatterCapsule",
+      "name": "Antimatter Capsule",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "PlasmaCapsule",
+          "item": "Plasma Capsule",
           "count": 1
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 1
         },
         {
@@ -5663,7 +5847,7 @@
       ],
       "results": [
         {
-          "item": "AntimatterCapsule",
+          "item": "Antimatter Capsule",
           "count": 1
         }
       ],
@@ -5671,22 +5855,22 @@
       "unlocked_by": "Tech1818",
       "tier_color": "Green"
     },
-    "Missile": {
+    "Missile Set": {
       "id": 144,
-      "name": "Missile",
+      "name": "Missile Set",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "CopperIngot",
+          "item": "Copper Ingot",
           "count": 6
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 3
         },
         {
-          "item": "CombustiveUnit",
+          "item": "Combustible Unit",
           "count": 2
         },
         {
@@ -5696,7 +5880,7 @@
       ],
       "results": [
         {
-          "item": "Missile",
+          "item": "Missile Set",
           "count": 1
         }
       ],
@@ -5704,14 +5888,14 @@
       "unlocked_by": "Tech1806",
       "tier_color": "Blue"
     },
-    "SupersonicMissile": {
+    "Supersonic Missile Set": {
       "id": 145,
-      "name": "SupersonicMissile",
+      "name": "Supersonic Missile Set",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "Missile",
+          "item": "Missile Set",
           "count": 2
         },
         {
@@ -5719,7 +5903,7 @@
           "count": 4
         },
         {
-          "item": "ExplosiveUnit",
+          "item": "Explosive Unit",
           "count": 4
         },
         {
@@ -5729,7 +5913,7 @@
       ],
       "results": [
         {
-          "item": "SupersonicMissile",
+          "item": "Supersonic Missile Set",
           "count": 2
         }
       ],
@@ -5737,28 +5921,28 @@
       "unlocked_by": "Tech1815",
       "tier_color": "Yellow"
     },
-    "GravitonMissile": {
+    "Gravity Missile Set": {
       "id": 146,
-      "name": "GravitonMissile",
+      "name": "Gravity Missile Set",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "SupersonicMissile",
+          "item": "Supersonic Missile Set",
           "count": 3
         },
         {
-          "item": "CrystalExplosive",
+          "item": "Crystal Explosive Unit",
           "count": 6
         },
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "GravitonMissile",
+          "item": "Gravity Missile Set",
           "count": 3
         }
       ],
@@ -5766,14 +5950,14 @@
       "unlocked_by": "Tech1817",
       "tier_color": "Green"
     },
-    "GroundFighterE": {
+    "Prototype": {
       "id": 147,
-      "name": "GroundFighterE",
+      "name": "Prototype",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 3
         },
         {
@@ -5781,17 +5965,17 @@
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "GroundFighterE",
+          "item": "Prototype",
           "count": 1
         }
       ],
@@ -5799,32 +5983,32 @@
       "unlocked_by": "Tech1819",
       "tier_color": "Blue"
     },
-    "GroundFighterA": {
+    "Precision Drone": {
       "id": 148,
-      "name": "GroundFighterA",
+      "name": "Precision Drone",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "GroundFighterE",
+          "item": "Prototype",
           "count": 1
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         },
         {
-          "item": "PhotonCombiner",
+          "item": "Photon Combiner",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "GroundFighterA",
+          "item": "Precision Drone",
           "count": 1
         }
       ],
@@ -5832,18 +6016,18 @@
       "unlocked_by": "Tech1820",
       "tier_color": "Red"
     },
-    "GroundFighterF": {
+    "Attack Drone": {
       "id": 149,
-      "name": "GroundFighterF",
+      "name": "Attack Drone",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "GroundFighterE",
+          "item": "Prototype",
           "count": 1
         },
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         },
         {
@@ -5851,13 +6035,13 @@
           "count": 1
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "GroundFighterF",
+          "item": "Attack Drone",
           "count": 1
         }
       ],
@@ -5865,18 +6049,18 @@
       "unlocked_by": "Tech1821",
       "tier_color": "Yellow"
     },
-    "SpaceFighterA": {
+    "Corvette": {
       "id": 150,
-      "name": "SpaceFighterA",
+      "name": "Corvette",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "TitaniumAlloy",
+          "item": "Titanium Alloy",
           "count": 5
         },
         {
-          "item": "ReinforcedThruster",
+          "item": "Reinforced Thruster",
           "count": 1
         },
         {
@@ -5884,13 +6068,13 @@
           "count": 2
         },
         {
-          "item": "ParticleContainer",
+          "item": "Particle Container",
           "count": 3
         }
       ],
       "results": [
         {
-          "item": "SpaceFighterA",
+          "item": "Corvette",
           "count": 1
         }
       ],
@@ -5898,18 +6082,18 @@
       "unlocked_by": "Tech1822",
       "tier_color": "Purple"
     },
-    "SpaceFighterF": {
+    "Destroyer": {
       "id": 151,
-      "name": "SpaceFighterF",
+      "name": "Destroyer",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 20
         },
         {
-          "item": "ReinforcedThruster",
+          "item": "Reinforced Thruster",
           "count": 4
         },
         {
@@ -5917,13 +6101,13 @@
           "count": 4
         },
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "SpaceFighterF",
+          "item": "Destroyer",
           "count": 1
         }
       ],
@@ -5931,9 +6115,9 @@
       "unlocked_by": "Tech1823",
       "tier_color": "Green"
     },
-    "BattleBase": {
+    "Battlefield Analysis Base": {
       "id": 152,
-      "name": "BattleBase",
+      "name": "Battlefield Analysis Base",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
@@ -5942,11 +6126,11 @@
           "count": 12
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 18
         },
         {
-          "item": "MicrocrystallineComponent",
+          "item": "Microcrystalline Component",
           "count": 6
         },
         {
@@ -5956,7 +6140,7 @@
       ],
       "results": [
         {
-          "item": "BattleBase",
+          "item": "Battlefield Analysis Base",
           "count": 1
         }
       ],
@@ -5964,32 +6148,32 @@
       "unlocked_by": "Tech1826",
       "tier_color": "Blue"
     },
-    "MatrixLabMK2": {
+    "Self-evolution Lab": {
       "id": 153,
-      "name": "MatrixLabMK2",
+      "name": "Self-evolution Lab",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "MatrixLab",
+          "item": "Matrix Lab",
           "count": 1
         },
         {
-          "item": "DFSiliconNeuron",
+          "item": "Silicon-based Neuron",
           "count": 10
         },
         {
-          "item": "DFMemoryUnit",
+          "item": "Dark Fog Matrix",
           "count": 20
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "MatrixLabMK2",
+          "item": "Self-evolution Lab",
           "count": 1
         }
       ],
@@ -5997,32 +6181,32 @@
       "unlocked_by": "Tech1901",
       "tier_color": "Red"
     },
-    "AssemblingMachineMK4": {
+    "Re-composing Assembler": {
       "id": 154,
-      "name": "AssemblingMachineMK4",
+      "name": "Re-composing Assembler",
       "made_in": "AssemblingMachine",
       "time": 5.0,
       "ingredients": [
         {
-          "item": "AssemblingMachineMK3",
+          "item": "Assembling Machine Mk.III",
           "count": 1
         },
         {
-          "item": "DFReassembler",
+          "item": "Matter Recombinator",
           "count": 10
         },
         {
-          "item": "DFEnergyFragment",
+          "item": "Energy Shard",
           "count": 30
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "AssemblingMachineMK4",
+          "item": "Re-composing Assembler",
           "count": 1
         }
       ],
@@ -6030,32 +6214,32 @@
       "unlocked_by": "Tech1902",
       "tier_color": "Purple"
     },
-    "SmelterMK3": {
+    "Negentropy Smelter": {
       "id": 155,
-      "name": "SmelterMK3",
+      "name": "Negentropy Smelter",
       "made_in": "AssemblingMachine",
       "time": 6.0,
       "ingredients": [
         {
-          "item": "PlaneSmelter",
+          "item": "Plane Smelter",
           "count": 1
         },
         {
-          "item": "DFSingularity",
+          "item": "Negentropy Singularity",
           "count": 10
         },
         {
-          "item": "DFEnergyFragment",
+          "item": "Energy Shard",
           "count": 30
         },
         {
-          "item": "QuantumChip",
+          "item": "Quantum Chip",
           "count": 4
         }
       ],
       "results": [
         {
-          "item": "SmelterMK3",
+          "item": "Negentropy Smelter",
           "count": 1
         }
       ],
@@ -6063,32 +6247,32 @@
       "unlocked_by": "Tech1903",
       "tier_color": "Purple"
     },
-    "VirtualFuelRod": {
+    "Strange Annihilation Fuel Rod": {
       "id": 156,
-      "name": "VirtualFuelRod",
+      "name": "Strange Annihilation Fuel Rod",
       "made_in": "AssemblingMachine",
       "time": 32.0,
       "ingredients": [
         {
-          "item": "AntimatterFuelRod",
+          "item": "Antimatter Fuel Rod",
           "count": 8
         },
         {
-          "item": "DFVirtualParticle",
+          "item": "Core Element",
           "count": 1
         },
         {
-          "item": "StrangeMatter",
+          "item": "Strange Matter",
           "count": 2
         },
         {
-          "item": "FrameMaterial",
+          "item": "Frame Material",
           "count": 1
         }
       ],
       "results": [
         {
-          "item": "VirtualFuelRod",
+          "item": "Strange Annihilation Fuel Rod",
           "count": 1
         }
       ],
@@ -6096,9 +6280,9 @@
       "unlocked_by": "Tech1904",
       "tier_color": "Green"
     },
-    "GroundPlasmaTurret": {
+    "SR Plasma Turret": {
       "id": 157,
-      "name": "GroundPlasmaTurret",
+      "name": "SR Plasma Turret",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
@@ -6107,11 +6291,11 @@
           "count": 15
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 5
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 5
         },
         {
@@ -6121,7 +6305,7 @@
       ],
       "results": [
         {
-          "item": "GroundPlasmaTurret",
+          "item": "SR Plasma Turret",
           "count": 1
         }
       ],
@@ -6129,18 +6313,18 @@
       "unlocked_by": "Tech1811",
       "tier_color": "Purple"
     },
-    "EMDisturbCapsule": {
+    "Jamming Capsule": {
       "id": 158,
-      "name": "EMDisturbCapsule",
+      "name": "Jamming Capsule",
       "made_in": "AssemblingMachine",
       "time": 2.0,
       "ingredients": [
         {
-          "item": "ElectromagneticTurbine",
+          "item": "Electromagnetic Turbine",
           "count": 1
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 1
         },
         {
@@ -6150,7 +6334,7 @@
       ],
       "results": [
         {
-          "item": "EMDisturbCapsule",
+          "item": "Jamming Capsule",
           "count": 1
         }
       ],
@@ -6158,28 +6342,28 @@
       "unlocked_by": "Tech1810",
       "tier_color": "Red"
     },
-    "EMSuppressCapsule": {
+    "Suppressing Capsule": {
       "id": 159,
-      "name": "EMSuppressCapsule",
+      "name": "Suppressing Capsule",
       "made_in": "AssemblingMachine",
       "time": 8.0,
       "ingredients": [
         {
-          "item": "EMDisturbCapsule",
+          "item": "Jamming Capsule",
           "count": 2
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         },
         {
-          "item": "TitaniumGlass",
+          "item": "Titanium Glass",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "EMSuppressCapsule",
+          "item": "Suppressing Capsule",
           "count": 2
         }
       ],
@@ -6187,18 +6371,18 @@
       "unlocked_by": "Tech1824",
       "tier_color": "Yellow"
     },
-    "InserterMK4": {
+    "Pile Sorter": {
       "id": 160,
-      "name": "InserterMK4",
+      "name": "Pile Sorter",
       "made_in": "AssemblingMachine",
       "time": 1.0,
       "ingredients": [
         {
-          "item": "InserterMK3",
+          "item": "Sorter Mk.III",
           "count": 2
         },
         {
-          "item": "SuperMagneticRing",
+          "item": "Super-magnetic Ring",
           "count": 1
         },
         {
@@ -6208,7 +6392,7 @@
       ],
       "results": [
         {
-          "item": "InserterMK4",
+          "item": "Pile Sorter",
           "count": 1
         }
       ],
@@ -6216,14 +6400,14 @@
       "unlocked_by": "Tech1607",
       "tier_color": "Yellow"
     },
-    "LaserTower": {
+    "Holo Beacon": {
       "id": 161,
-      "name": "LaserTower",
+      "name": "Holo Beacon",
       "made_in": "AssemblingMachine",
       "time": 4.0,
       "ingredients": [
         {
-          "item": "IronIngot",
+          "item": "Iron Ingot",
           "count": 3
         },
         {
@@ -6231,17 +6415,17 @@
           "count": 4
         },
         {
-          "item": "PlasmaExciter",
+          "item": "Plasma Exciter",
           "count": 2
         },
         {
-          "item": "CircuitBoard",
+          "item": "Circuit Board",
           "count": 2
         }
       ],
       "results": [
         {
-          "item": "LaserTower",
+          "item": "Holo Beacon",
           "count": 1
         }
       ],

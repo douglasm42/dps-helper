@@ -14,10 +14,12 @@
 .count { font-size: .8rem; color: #a6adc8; }
 th.asc::after { content: " ▲"; font-size: .6rem; }
 th.desc::after { content: " ▼"; font-size: .6rem; }
-td { vertical-align: top; }
-th:nth-child(1), td:nth-child(1) { width: 40px; }
-th:nth-child(4), td:nth-child(4) { width: 50px; }
-th:nth-child(8), td:nth-child(8) { width: 70px; }
+td { vertical-align: middle; }
+th:nth-child(3), td:nth-child(3) { width: 50px; text-align: center; }
+th:nth-child(7), td:nth-child(7) { width: 50px; }
+th:nth-child(4), td:nth-child(4) { min-width: 200px; }
+th:nth-child(5), td:nth-child(5) { min-width: 200px; }
+.num { text-align: center; font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
@@ -32,20 +34,21 @@ th:nth-child(8), td:nth-child(8) { width: 70px; }
         <input type="text" id="search" placeholder="Search recipes or items..." oninput="render()">
         <select id="machine-filter" onchange="render()">
           <option value="">All machines</option>
-          <option value="Smelter">Smelter</option>
+          <option value="Smelter">Arc Smelter</option>
           <option value="ChemicalPlant">Chemical Plant</option>
           <option value="OilRefinery">Oil Refinery</option>
-          <option value="AssemblingMachine">Assembling Machine</option>
-          <option value="MiniatureParticleCollider">Particle Collider</option>
+          <option value="AssemblingMachine">Assembling Machine Mk.I</option>
+          <option value="MiniatureParticleCollider">Miniature Particle Collider</option>
           <option value="Fractionator">Fractionator</option>
           <option value="MatrixLab">Matrix Lab</option>
         </select>
       </div>
       <div class="count" id="count"></div>
     </div>
+    <div id="machine-speed-selectors" style="margin-bottom:12px;"></div>
+    </div>
     <table>
       <thead><tr>
-        <th onclick="sortBy('id')">ID</th>
         <th onclick="sortBy('name')">Recipe</th>
         <th onclick="sortBy('machine')">Machine</th>
         <th onclick="sortBy('time')">Time</th>
