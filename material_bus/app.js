@@ -4,6 +4,14 @@ const TIER_ICONS = {
   Blue: "t-matrix", Red: "e-matrix", Yellow: "c-matrix",
   Purple: "i-matrix", Green: "g-matrix", White: "u-matrix"
 };
+const TIER_NAMES = {
+  Blue: "Electromagnetic Matrix",
+  Red: "Energy Matrix",
+  Yellow: "Chemical Matrix",
+  Purple: "Information Matrix",
+  Green: "Gravity Matrix",
+  White: "Universe Matrix"
+};
 
 const MACHINE_OPTIONS = {
   Smelter: [
@@ -129,7 +137,7 @@ function renderSidebar() {
       img.style.marginRight = "4px";
       h3.appendChild(img);
     }
-    h3.appendChild(document.createTextNode(tier));
+    h3.appendChild(document.createTextNode(tier !== "None" ? tier + " Tier" : tier));
     h3.onclick = () => {
       const items = tierDiv.querySelectorAll(".building-item");
       const allDisabled = [...items].every(item => item.classList.contains("disabled"));
