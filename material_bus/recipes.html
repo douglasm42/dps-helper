@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSP Recipes</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
+.filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.filters input, .filters select { background: #1e1e2e; color: #cdd6f4; border: 1px solid #585b70; border-radius: 4px; padding: 4px 8px; font-size: .8rem; }
+.filters input::placeholder { color: #6c7086; }
+.filters select option { background: #1e1e2e; }
+.count { font-size: .8rem; color: #a6adc8; }
+th.asc::after { content: " ▲"; font-size: .6rem; }
+th.desc::after { content: " ▼"; font-size: .6rem; }
+td { vertical-align: top; }
+th:nth-child(1), td:nth-child(1) { width: 40px; }
+th:nth-child(4), td:nth-child(4) { width: 50px; }
+th:nth-child(8), td:nth-child(8) { width: 70px; }
+</style>
+</head>
+<body>
+<div class="layout" style="flex-direction:column;max-width:1400px;margin:0 auto;">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+    <h1>📜 DSP Recipes</h1>
+    <a href="index.html" style="color:#89b4fa;font-size:.85rem;">← Material Bus</a>
+  </div>
+  <div class="main">
+    <div class="header-row">
+      <div class="filters">
+        <input type="text" id="search" placeholder="Search recipes or items..." oninput="render()">
+        <select id="machine-filter" onchange="render()">
+          <option value="">All machines</option>
+          <option value="Smelter">Smelter</option>
+          <option value="ChemicalPlant">Chemical Plant</option>
+          <option value="OilRefinery">Oil Refinery</option>
+          <option value="AssemblingMachine">Assembling Machine</option>
+          <option value="MiniatureParticleCollider">Particle Collider</option>
+          <option value="Fractionator">Fractionator</option>
+          <option value="MatrixLab">Matrix Lab</option>
+        </select>
+      </div>
+      <div class="count" id="count"></div>
+    </div>
+    <table>
+      <thead><tr>
+        <th onclick="sortBy('id')">ID</th>
+        <th onclick="sortBy('name')">Recipe</th>
+        <th onclick="sortBy('machine')">Machine</th>
+        <th onclick="sortBy('time')">Time</th>
+        <th>Ingredients</th>
+        <th>Results</th>
+        <th>Unlocked By</th>
+        <th onclick="sortBy('tier')">Tier</th>
+      </tr></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+</div>
+<script src="recipes.js"></script>
+</body>
+</html>
