@@ -1,25 +1,3 @@
-const MACHINE_OPTIONS = {
-  Smelter: [
-    { name: "Arc Smelter", icon: "smelter", speed: 1 },
-    { name: "Plane Smelter", icon: "smelter-2", speed: 2 },
-    { name: "Negentropy Smelter", icon: "smelter-3", speed: 3 }
-  ],
-  AssemblingMachine: [
-    { name: "Assembling Machine Mk.I", icon: "assembler-1", speed: 0.75 },
-    { name: "Assembling Machine Mk.II", icon: "assembler-2", speed: 1 },
-    { name: "Assembling Machine Mk.III", icon: "assembler-3", speed: 1.5 },
-    { name: "Re-composing Assembler", icon: "assembler-4", speed: 2 }
-  ],
-  ChemicalPlant: [
-    { name: "Chemical Plant", icon: "chemical-plant", speed: 1 },
-    { name: "Quantum Chemical Plant", icon: "chemical-plant-2", speed: 2 }
-  ],
-  MatrixLab: [
-    { name: "Matrix Lab", icon: "lab", speed: 1 },
-    { name: "Self-evolution Lab", icon: "lab-2", speed: 2 }
-  ]
-};
-
 const MACHINE_INFO = {
   Smelter:                    { icon: "smelter",          name: "Arc Smelter" },
   ChemicalPlant:              { icon: "chemical-plant",   name: "Chemical Plant" },
@@ -36,55 +14,6 @@ let ITEM_ICONS = {};
 let TECH_ICONS = {};
 let sortField = "id";
 let sortDir = 1;
-
-let machineSpeeds = {};
-for (const key of Object.keys(MACHINE_OPTIONS)) {
-  machineSpeeds[key] = MACHINE_OPTIONS[key][0].speed;
-}
-
-const TIER_ICONS = {
-  Blue: "t-matrix", Red: "e-matrix", Yellow: "c-matrix",
-  Purple: "i-matrix", Green: "g-matrix", White: "u-matrix"
-};
-
-function setMachineSpeed(key, value) {
-  machineSpeeds[key] = parseFloat(value);
-  render();
-}
-
-function buildMachineSelectors(containerId) {
-  const container = document.getElementById(containerId);
-  if (!container) return;
-  container.innerHTML = "";
-  const wrapper = document.createElement("div");
-  wrapper.style.cssText = "display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.9rem;";
-  for (const [key, options] of Object.entries(MACHINE_OPTIONS)) {
-    const select = document.createElement("select");
-    select.style.cssText = "background:#1e1e2e;color:#cdd6f4;border:1px solid #585b70;border-radius:4px;padding:4px 8px;font-size:.8rem;";
-    select.onchange = () => setMachineSpeed(key, select.value);
-    options.forEach((opt) => {
-      const option = document.createElement("option");
-      option.value = opt.speed;
-      option.textContent = opt.name;
-      select.appendChild(option);
-    });
-    select.value = machineSpeeds[key];
-    const label = document.createElement("span");
-    label.textContent = key + ": ";
-    label.style.cssText = "color:#a6adc8;font-size:.8rem;";
-    wrapper.appendChild(label);
-    wrapper.appendChild(select);
-    wrapper.appendChild(document.createTextNode(" "));
-  }
-  container.appendChild(wrapper);
-}
-
-function getMachineOption(machineType) {
-  const options = MACHINE_OPTIONS[machineType];
-  if (!options) return null;
-  const speed = machineSpeeds[machineType] || 1;
-  return options.find(o => o.speed === speed) || options[0];
-}
 
 function itemBadge(name) {
   if (ITEM_ICONS[name]) {
@@ -126,7 +55,6 @@ function render() {
     return true;
   });
 
-  const TIER_ORDER = ["None", "Blue", "Red", "Yellow", "Purple", "Green", "White"];
   rows.sort((a, b) => {
     let va, vb;
     if (sortField === "name") { va = a.n; vb = b.n; }
@@ -141,9 +69,9 @@ function render() {
   rows.forEach(r => {
     const tr = document.createElement("tr");
     const speed = machineSpeeds[r.m] || 1;
-    const rate = (n, t) => ((n / t) * speed).toFixed(2).replace(/\.?0+$/, "");
-    const ings = r.i.map(x => `${x[1]}x ${itemBadge(x[0])} <span class="rate">${rate(x[1], r.t)}/s</span>`).join("<br>");
-    const ress = r.r.map(x => `${x[1]}x ${itemBadge(x[0])} <span class="rate">${rate(x[1], r.t)}/s</span>`).join("<br>");
+    const rate = (n, t) => formatRateDisplay((n / t) * speed);
+    const ings = r.i.map(x => `${x[1]}x ${itemBadge(x[0])} <span class="rate">${rate(x[1], r.t)}</span>`).join("<br>");
+    const ress = r.r.map(x => `${x[1]}x ${itemBadge(x[0])} <span class="rate">${rate(x[1], r.t)}</span>`).join("<br>");
     const selOpt = getMachineOption(r.m);
     const mi = selOpt || MACHINE_INFO[r.m];
     const recipeIcon = ITEM_ICONS[r.n] || (r.r.length > 0 ? ITEM_ICONS[r.r[0][0]] : null);
@@ -173,4 +101,5 @@ function sortBy(field) {
   render();
 }
 
+onDataChange(render);
 fetch("dsp_latest_flat.json").then(r => r.json()).then(build);

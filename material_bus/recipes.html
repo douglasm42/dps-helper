@@ -23,7 +23,7 @@ th:nth-child(5), td:nth-child(5) { min-width: 200px; }
 </style>
 </head>
 <body>
-<div class="layout" style="flex-direction:column;max-width:1400px;margin:0 auto;">
+<div class="layout" style="display:flex;flex-direction:column;max-width:1400px;margin:0 auto;">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
     <h1>📜 DSP Recipes</h1>
     <a href="index.html" style="color:#89b4fa;font-size:.85rem;">← Material Bus</a>
@@ -45,7 +45,7 @@ th:nth-child(5), td:nth-child(5) { min-width: 200px; }
       </div>
       <div class="count" id="count"></div>
     </div>
-    <div id="machine-speed-selectors" style="margin-bottom:12px;"></div>
+      <div id="machine-speed-selectors"></div>
     </div>
     <table>
       <thead><tr>
@@ -61,6 +61,7 @@ th:nth-child(5), td:nth-child(5) { min-width: 200px; }
     </table>
   </div>
 </div>
+<script src="utils.js"></script>
 <script src="recipes.js"></script>
 </body>
 </html>

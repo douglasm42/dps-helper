@@ -7,9 +7,10 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>🏭 DSP Material Bus Calculator <a href="recipes.html" style="font-size:.85rem;color:#89b4fa;text-decoration:none;font-weight:400;margin-left:12px;">📜 Recipes</a></h1>
+<div class="layout">
+  <h1>🏭 DSP Material Bus Calculator <a href="recipes.html" style="font-size:.85rem;color:#89b4fa;text-decoration:none;font-weight:400;margin-left:12px;">📜 Recipes</a></h1>
   <div id="machine-speed-selectors"></div>
-  <div class="layout">
+  <div class="layout-row">
     <div class="sidebar">
       <div class="actions">
         <button onclick="selectAll()">Select All</button>
@@ -19,19 +20,32 @@
     </div>
     <div class="main">
       <div class="summary" id="summary-bar">Select buildings to see material rates.</div>
-    <table>
-      <thead><tr>
-        <th>#</th>
-        <th onclick="sortBy('name')">Material</th>
-        <th onclick="sortBy('type')">Type</th>
-        <th onclick="sortBy('tier')">Tier</th>
-        <th onclick="sortBy('count')">Used In</th>
-        <th onclick="sortBy('rate')">Rate (items/s)</th>
-      </tr></thead>
-      <tbody id="table-body"></tbody>
-    </table>
+      <div class="tab-bar">
+        <button class="tab active" data-tab="bus">Material Bus</button>
+        <button class="tab" data-tab="usage">Recipe Usage</button>
+      </div>
+      <div class="tab-panel active" id="tab-bus">
+        <table>
+          <thead><tr>
+            <th>#</th>
+            <th onclick="sortBy('name')">Material</th>
+            <th onclick="sortBy('tier')">Tier</th>
+            <th onclick="sortBy('count')">Used In</th>
+            <th onclick="sortBy('value')" id="value-header">Rate (items/s)</th>
+          </tr></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+      <div class="tab-panel" id="tab-usage">
+        <table id="usage-table">
+          <thead id="usage-thead"></thead>
+          <tbody id="usage-tbody"></tbody>
+        </table>
+      </div>
+    </div>
   </div>
 </div>
+<script src="utils.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
